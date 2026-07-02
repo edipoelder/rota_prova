@@ -1,0 +1,41 @@
+<?xml version="1.0" ?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.1" creator="Script Python - OSRM" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <name>Rota proposta</name>
+  </metadata>
+  <wpt lat="-6.833698" lon="-35.121316">
+    <name>Mamanguape - PB</name>
+    <desc>Parada 1</desc>
+    <type>Cidade</type>
+  </wpt>
+  <wpt lat="-6.8513982" lon="-35.4915582">
+    <name>Guarabira - PB</name>
+    <desc>Parada 2</desc>
+    <type>Cidade</type>
+  </wpt>
+  <wpt lat="-7.7452689" lon="-35.2286396">
+    <name>Nazaré da Mata - PE</name>
+    <desc>Parada 3</desc>
+    <type>Cidade</type>
+  </wpt>
+  <wpt lat="-8.0584933" lon="-34.8848193">
+    <name>Recife - PE</name>
+    <desc>Parada 4</desc>
+    <type>Cidade</type>
+  </wpt>
+  <wpt lat="-8.8905889" lon="-36.4930896">
+    <name>Garanhuns - PE</name>
+    <desc>Parada 5</desc>
+    <type>Cidade</type>
+  </wpt>
+  <trk>
+    <name>Rota</name>
+    <trkseg>
+      <trkpt lat="-6.833698" lon="-35.121316"/>
+      <trkpt lat="-6.8513982" lon="-35.4915582"/>
+      <trkpt lat="-7.7452689" lon="-35.2286396"/>
+      <trkpt lat="-8.0584933" lon="-34.8848193"/>
+      <trkpt lat="-8.8905889" lon="-36.4930896"/>
+    </trkseg>
+  </trk>
+</gpx>

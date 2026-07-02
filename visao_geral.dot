@@ -1,0 +1,46 @@
+graph G {
+  rankdir=LR;
+  node [shape=circle, style=filled, fillcolor=lightblue];
+
+  "Dourados (MS)" -- "Campo Grande (MS)" [label="225km, 206min"];
+  "Fortaleza (CE)" -- "Mossoró (RN)" [label="232km, 212min"];
+  "Cajazeiras (PB)" -- "Pau dos Ferros (RN)" [label="101km, 92min"];
+  "Guarabira (PB)" -- "Mamanguape (PB)" [label="47km, 54min"];
+  "Guarabira (PB)" -- "Nazaré da Mata (PE)" [label="131km, 128min"];
+  "Guarabira (PB)" -- "Recife (PE)" [label="195km, 182min"];
+  "Guarabira (PB)" -- "Currais Novos (RN)" [label="184km, 158min"];
+  "Guarabira (PB)" -- "Natal (RN)" [label="150km, 152min"];
+  "Mamanguape (PB)" -- "Nazaré da Mata (PE)" [label="126km, 124min"];
+  "Mamanguape (PB)" -- "Recife (PE)" [label="159km, 140min"];
+  "Mamanguape (PB)" -- "Currais Novos (RN)" [label="227km, 190min"];
+  "Mamanguape (PB)" -- "Natal (RN)" [label="128km, 107min"];
+  "Garanhuns (PE)" -- "Nazaré da Mata (PE)" [label="245km, 208min"];
+  "Garanhuns (PE)" -- "Recife (PE)" [label="229km, 189min"];
+  "Garanhuns (PE)" -- "Maceió (AL)" [label="176km, 173min"];
+  "Nazaré da Mata (PE)" -- "Recife (PE)" [label="68km, 59min"];
+  "Nazaré da Mata (PE)" -- "Natal (RN)" [label="250km, 226min"];
+  "Parnaíba (PI)" -- "São Bernardo (MA)" [label="116km, 115min"];
+  "Itabaiana (SE)" -- "São Cristóvão (SE)" [label="67km, 61min"];
+  "Pau dos Ferros (RN)" -- "Currais Novos (RN)" [label="246km, 203min"];
+  "Pau dos Ferros (RN)" -- "Mossoró (RN)" [label="152km, 111min"];
+  "Pau dos Ferros (RN)" -- "Assu (RN)" [label="194km, 163min"];
+  "Currais Novos (RN)" -- "Mossoró (RN)" [label="199km, 160min"];
+  "Currais Novos (RN)" -- "Assu (RN)" [label="139km, 129min"];
+  "Currais Novos (RN)" -- "Natal (RN)" [label="180km, 137min"];
+  "Mossoró (RN)" -- "Assu (RN)" [label="71km, 70min"];
+  "Assu (RN)" -- "Natal (RN)" [label="206km, 195min"];
+  "Salvador (BA)" -- "Santo Antônio de Jesus (BA)" [label="178km, 165min"];
+  "Uberaba (MG)" -- "Uberlândia (MG)" [label="107km, 84min"];
+  "Juiz de Fora (MG)" -- "Rio de Janeiro (RJ)" [label="191km, 160min"];
+  "Juiz de Fora (MG)" -- "Seropédica (RJ)" [label="177km, 167min"];
+  "Juiz de Fora (MG)" -- "São Gonçalo (RJ)" [label="203km, 178min"];
+  "Assis (SP)" -- "Londrina (PR)" [label="144km, 132min"];
+  "Assis (SP)" -- "Maringá (PR)" [label="211km, 174min"];
+  "Assis (SP)" -- "Cornélio Procópio (PR)" [label="96km, 84min"];
+  "Rio de Janeiro (RJ)" -- "Seropédica (RJ)" [label="70km, 58min"];
+  "Rio de Janeiro (RJ)" -- "São Gonçalo (RJ)" [label="35km, 39min"];
+  "Seropédica (RJ)" -- "São Gonçalo (RJ)" [label="92km, 84min"];
+  "Londrina (PR)" -- "Maringá (PR)" [label="120km, 108min"];
+  "Londrina (PR)" -- "Cornélio Procópio (PR)" [label="86km, 88min"];
+  "Maringá (PR)" -- "Cornélio Procópio (PR)" [label="164km, 149min"];
+}

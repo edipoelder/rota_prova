@@ -1,0 +1,65 @@
+cidade1,estado1,cidade2,estado2,distancia_km
+Rio de Janeiro,RJ,São Gonçalo,RJ,24.04
+Guarabira,PB,Mamanguape,PB,40.92
+Itabaiana,SE,São Cristóvão,SE,43.67
+Nazaré da Mata,PE,Recife,PE,51.45
+Rio de Janeiro,RJ,Seropédica,RJ,54.10
+Londrina,PR,Cornélio Procópio,PR,57.87
+Assis,SP,Cornélio Procópio,PR,62.45
+Mossoró,RN,Assu,RN,64.67
+Seropédica,RJ,São Gonçalo,RJ,73.46
+Londrina,PR,Maringá,PR,83.87
+Salvador,BA,Santo Antônio de Jesus,BA,84.49
+Currais Novos,RN,Assu,RN,87.32
+Parnaíba,PI,São Bernardo,MA,88.41
+Cajazeiras,PB,Pau dos Ferros,RN,94.72
+Uberaba,MG,Uberlândia,MG,99.16
+Mamanguape,PB,Nazaré da Mata,PE,102.05
+Guarabira,PB,Nazaré da Mata,PE,103.54
+Mamanguape,PB,Natal,RN,114.74
+Assis,SP,Londrina,PR,115.25
+Juiz de Fora,MG,Seropédica,RJ,116.18
+Garanhuns,PE,Maceió,AL,118.44
+Guarabira,PB,Natal,RN,120.46
+Juiz de Fora,MG,São Gonçalo,RJ,123.45
+Juiz de Fora,MG,Rio de Janeiro,RJ,128.70
+Guarabira,PB,Currais Novos,RN,130.86
+Maringá,PR,Cornélio Procópio,PR,134.30
+Mamanguape,PB,Recife,PE,138.66
+Pau dos Ferros,RN,Mossoró,RN,140.03
+Guarabira,PB,Recife,PE,149.97
+Currais Novos,RN,Mossoró,RN,150.30
+Currais Novos,RN,Natal,RN,153.44
+Pau dos Ferros,RN,Assu,RN,154.57
+Mamanguape,PB,Currais Novos,RN,166.77
+Assis,SP,Maringá,PR,176.96
+Pau dos Ferros,RN,Currais Novos,RN,187.45
+Garanhuns,PE,Nazaré da Mata,PE,188.61
+Assu,RN,Natal,RN,190.35
+Vitória da Conquista,BA,Ilhéus,BA,193.20
+Teresina,PI,São Bernardo,MA,196.17
+Dourados,MS,Campo Grande,MS,196.38
+Garanhuns,PE,Recife,PE,199.62
+Recife,PE,Maceió,AL,199.82
+Fortaleza,CE,Mossoró,RN,203.36
+Ilhéus,BA,Santo Antônio de Jesus,BA,204.11
+Ilhéus,BA,Salvador,BA,210.31
+Guarabira,PB,Assu,RN,211.17
+Juiz de Fora,MG,Belo Horizonte,MG,213.55
+Nazaré da Mata,PE,Natal,RN,215.72
+Nazaré da Mata,PE,Currais Novos,RN,217.73
+Itabaiana,SE,Maceió,AL,218.31
+Nazaré da Mata,PE,Maceió,AL,218.71
+São Cristóvão,SE,Maceió,AL,221.45
+Garanhuns,PE,Itabaiana,SE,224.30
+Tauá,CE,Cajazeiras,PB,224.66
+Araguaína,TO,Marabá,PA,227.96
+Cascavel,PR,Maringá,PR,229.46
+Cajazeiras,PB,Mossoró,RN,231.70
+Cajazeiras,PB,Assu,RN,232.55
+Tauá,CE,Pau dos Ferros,RN,234.83
+Cajazeiras,PB,Currais Novos,RN,235.86
+Mamanguape,PB,Assu,RN,242.05
+Mossoró,RN,Natal,RN,246.14
+Três Lagoas,MS,Assis,SP,247.22
+Garanhuns,PE,São Cristóvão,SE,248.69

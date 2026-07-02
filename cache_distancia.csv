@@ -1,0 +1,1541 @@
+cidade1,estado1,cidade2,estado2,distancia_km,tempo_min
+Cáceres,MT,Três Lagoas,MS,1232.70,1108.3
+Brasília,DF,Três Lagoas,MS,878.69,694.2
+Sinop,MT,Três Lagoas,MS,1454.92,1350.3
+Dourados,MS,Três Lagoas,MS,473.50,377.9
+Campo Grande,MS,Três Lagoas,MS,326.07,279.5
+Três Lagoas,MS,Vitória da Conquista,BA,1583.09,1204.9
+Ilhéus,BA,Três Lagoas,MS,1846.43,1457.4
+Fortaleza,CE,Três Lagoas,MS,3032.41,2346.2
+Tauá,CE,Três Lagoas,MS,2709.35,2072.8
+Cajazeiras,PB,Três Lagoas,MS,2920.35,2208.0
+Guarabira,PB,Três Lagoas,MS,2857.62,2381.8
+Mamanguape,PB,Três Lagoas,MS,2931.96,2362.2
+Garanhuns,PE,Três Lagoas,MS,2584.30,2089.8
+Nazaré da Mata,PE,Três Lagoas,MS,2813.92,2267.1
+Petrolina,PE,Três Lagoas,MS,2345.91,1908.5
+Recife,PE,Três Lagoas,MS,2775.90,2228.9
+Teresina,PI,Três Lagoas,MS,2549.67,1956.0
+Parnaíba,PI,Três Lagoas,MS,2872.01,2226.7
+Itabaiana,SE,Três Lagoas,MS,2297.91,1860.7
+São Cristóvão,SE,Três Lagoas,MS,2280.06,1830.6
+Pau dos Ferros,RN,Três Lagoas,MS,3020.69,2299.4
+Currais Novos,RN,Três Lagoas,MS,2852.98,2388.0
+Mossoró,RN,Três Lagoas,MS,3172.99,2409.9
+Assu,RN,Três Lagoas,MS,3214.76,2462.0
+Natal,RN,Três Lagoas,MS,3056.08,2462.7
+São Bernardo,MA,Três Lagoas,MS,2805.73,2198.0
+Maceió,AL,Três Lagoas,MS,2549.55,2053.1
+Salvador,BA,Três Lagoas,MS,2098.99,1687.1
+Santo Antônio de Jesus,BA,Três Lagoas,MS,1922.87,1531.6
+Rio Branco,AC,Três Lagoas,MS,2965.27,2749.8
+Santarém,PA,Três Lagoas,MS,2741.91,2509.7
+Araguaína,TO,Três Lagoas,MS,1835.78,1542.5
+Ji-Paraná,RO,Três Lagoas,MS,2083.80,1917.9
+Manaus,AM,Três Lagoas,MS,3338.10,3356.3
+Macapá,AP,Três Lagoas,MS,3462.30,4551.6
+Belém,PA,Três Lagoas,MS,2642.11,2246.6
+Marabá,PA,Três Lagoas,MS,2108.37,1784.2
+São Félix do Xingu,PA,Três Lagoas,MS,2239.11,1922.9
+São Paulo,SP,Três Lagoas,MS,668.50,482.1
+Três Lagoas,MS,Vitória,ES,1525.93,1255.1
+Três Lagoas,MS,Uberaba,MG,521.10,409.5
+Juiz de Fora,MG,Três Lagoas,MS,1119.95,855.8
+Assis,SP,Três Lagoas,MS,341.88,263.2
+Rio de Janeiro,RJ,Três Lagoas,MS,1102.81,808.6
+Montes Claros,MG,Três Lagoas,MS,1110.53,833.7
+Três Lagoas,MS,Uberlândia,MG,486.68,379.0
+Belo Horizonte,MG,Três Lagoas,MS,941.98,738.9
+Seropédica,RJ,Três Lagoas,MS,1031.12,756.3
+São Gonçalo,RJ,Três Lagoas,MS,1114.78,826.1
+Cascavel,PR,Três Lagoas,MS,648.44,516.0
+Londrina,PR,Três Lagoas,MS,400.62,318.8
+Maringá,PR,Três Lagoas,MS,383.61,304.6
+Porto Alegre,RS,Três Lagoas,MS,1435.78,1173.7
+Florianópolis,SC,Três Lagoas,MS,1059.23,865.0
+Cornélio Procópio,PR,Três Lagoas,MS,406.31,329.4
+Brasília,DF,Cáceres,MT,1290.10,1197.9
+Cáceres,MT,Sinop,MT,616.15,595.5
+Cáceres,MT,Dourados,MS,1146.41,1046.8
+Campo Grande,MS,Cáceres,MT,922.40,845.0
+Cáceres,MT,Vitória da Conquista,BA,2363.76,1972.3
+Cáceres,MT,Ilhéus,BA,2627.09,2224.8
+Cáceres,MT,Fortaleza,CE,3439.15,2872.3
+Cáceres,MT,Tauá,CE,3116.08,2598.9
+Cajazeiras,PB,Cáceres,MT,3327.08,2734.1
+Cáceres,MT,Guarabira,PB,3711.72,3045.3
+Cáceres,MT,Mamanguape,PB,3583.92,3084.9
+Cáceres,MT,Garanhuns,PE,3236.27,2812.6
+Cáceres,MT,Nazaré da Mata,PE,3465.89,2989.8
+Cáceres,MT,Petrolina,PE,2827.42,2497.8
+Cáceres,MT,Recife,PE,3427.87,2951.7
+Cáceres,MT,Teresina,PI,2762.35,2445.4
+Cáceres,MT,Parnaíba,PI,3094.70,2726.2
+Cáceres,MT,Itabaiana,SE,2949.88,2583.5
+Cáceres,MT,São Cristóvão,SE,2932.03,2553.3
+Cáceres,MT,Pau dos Ferros,RN,3427.42,2825.5
+Currais Novos,RN,Cáceres,MT,3607.30,2980.7
+Cáceres,MT,Mossoró,RN,3579.73,2936.0
+Assu,RN,Cáceres,MT,3621.49,2988.1
+Cáceres,MT,Natal,RN,3786.88,3117.9
+Cáceres,MT,São Bernardo,MA,2981.07,2663.8
+Cáceres,MT,Maceió,AL,3201.52,2775.9
+Cáceres,MT,Salvador,BA,2750.96,2409.8
+Cáceres,MT,Santo Antônio de Jesus,BA,2703.53,2299.1
+Cáceres,MT,Rio Branco,AC,1748.18,1657.8
+Cáceres,MT,Santarém,PA,1903.14,1754.9
+Araguaína,TO,Cáceres,MT,2037.79,1893.9
+Cáceres,MT,Ji-Paraná,RO,866.71,826.0
+Cáceres,MT,Manaus,AM,2121.01,2264.4
+Cáceres,MT,Macapá,AP,2623.53,3796.9
+Belém,PA,Cáceres,MT,2585.36,2445.7
+Cáceres,MT,Marabá,PA,2051.63,1983.3
+Cáceres,MT,São Félix do Xingu,PA,2072.90,2033.3
+Cáceres,MT,São Paulo,SP,1749.98,1486.0
+Cáceres,MT,Vitória,ES,2314.19,2162.8
+Cáceres,MT,Uberaba,MG,1374.37,1227.3
+Cáceres,MT,Juiz de Fora,MG,2177.42,1845.7
+Assis,SP,Cáceres,MT,1497.86,1287.4
+Cáceres,MT,Rio de Janeiro,RJ,2160.27,1798.5
+Cáceres,MT,Montes Claros,MG,1891.19,1601.1
+Cáceres,MT,Uberlândia,MG,1266.44,1149.0
+Belo Horizonte,MG,Cáceres,MT,1801.35,1644.4
+Cáceres,MT,Seropédica,RJ,2088.59,1746.3
+Cáceres,MT,São Gonçalo,RJ,2172.24,1816.0
+Cascavel,PR,Cáceres,MT,1552.45,1414.6
+Cáceres,MT,Londrina,PR,1556.60,1343.0
+Cáceres,MT,Maringá,PR,1485.80,1301.1
+Cáceres,MT,Porto Alegre,RS,2333.44,2080.2
+Cáceres,MT,Florianópolis,SC,2207.89,1879.8
+Cornélio Procópio,PR,Cáceres,MT,1562.29,1353.6
+Brasília,DF,Sinop,MT,1437.90,1369.1
+Brasília,DF,Dourados,MS,1270.17,1016.3
+Brasília,DF,Campo Grande,MS,1046.17,814.5
+Brasília,DF,Vitória da Conquista,BA,1043.08,934.6
+Brasília,DF,Ilhéus,BA,1311.73,1192.1
+Brasília,DF,Fortaleza,CE,2159.38,1687.5
+Brasília,DF,Tauá,CE,1836.32,1414.1
+Brasília,DF,Cajazeiras,PB,2047.31,1549.2
+Brasília,DF,Guarabira,PB,2431.95,1860.4
+Brasília,DF,Mamanguape,PB,2304.15,1900.1
+Brasília,DF,Garanhuns,PE,1956.50,1627.7
+Brasília,DF,Nazaré da Mata,PE,2186.12,1805.0
+Brasília,DF,Petrolina,PE,1547.65,1313.0
+Brasília,DF,Recife,PE,2148.10,1766.8
+Brasília,DF,Teresina,PI,1676.64,1297.3
+Brasília,DF,Parnaíba,PI,1998.98,1568.0
+Brasília,DF,Itabaiana,SE,1670.11,1398.6
+Brasília,DF,São Cristóvão,SE,1652.26,1368.5
+Brasília,DF,Pau dos Ferros,RN,2147.65,1640.7
+Brasília,DF,Currais Novos,RN,2327.54,1795.9
+Brasília,DF,Mossoró,RN,2299.96,1751.1
+Assu,RN,Brasília,DF,2341.73,1803.3
+Brasília,DF,Natal,RN,2507.11,1933.1
+Brasília,DF,São Bernardo,MA,1932.70,1539.3
+Brasília,DF,Maceió,AL,1921.75,1591.0
+Brasília,DF,Salvador,BA,1471.19,1225.0
+Brasília,DF,Santo Antônio de Jesus,BA,1370.33,1150.1
+Brasília,DF,Rio Branco,AC,3023.68,2833.9
+Brasília,DF,Santarém,PA,2300.95,2048.2
+Araguaína,TO,Brasília,DF,1123.97,1005.6
+Brasília,DF,Ji-Paraná,RO,2142.22,2002.0
+Brasília,DF,Manaus,AM,3396.52,3440.5
+Brasília,DF,Macapá,AP,3027.33,4095.5
+Belém,PA,Brasília,DF,1930.29,1709.7
+Brasília,DF,Marabá,PA,1396.56,1247.3
+Brasília,DF,São Félix do Xingu,PA,1527.30,1386.0
+Brasília,DF,São Paulo,SP,1003.70,739.8
+Brasília,DF,Vitória,ES,1238.37,1194.8
+Brasília,DF,Uberaba,MG,523.25,399.8
+Brasília,DF,Juiz de Fora,MG,983.24,906.9
+Assis,SP,Brasília,DF,960.34,765.5
+Brasília,DF,Rio de Janeiro,RJ,1170.94,1051.0
+Brasília,DF,Montes Claros,MG,632.62,597.6
+Brasília,DF,Uberlândia,MG,421.38,326.6
+Belo Horizonte,MG,Brasília,DF,731.73,679.4
+Brasília,DF,Seropédica,RJ,1342.30,1000.1
+Brasília,DF,São Gonçalo,RJ,1183.03,1069.4
+Brasília,DF,Cascavel,PR,1408.64,1115.8
+Brasília,DF,Londrina,PR,1102.97,891.8
+Brasília,DF,Maringá,PR,1143.81,904.4
+Brasília,DF,Porto Alegre,RS,2111.18,1589.2
+Brasília,DF,Florianópolis,SC,1670.79,1269.7
+Brasília,DF,Cornélio Procópio,PR,1116.62,833.6
+Dourados,MS,Sinop,MT,1365.62,1288.3
+Campo Grande,MS,Sinop,MT,1141.61,1086.5
+Sinop,MT,Vitória da Conquista,BA,2582.97,2213.8
+Ilhéus,BA,Sinop,MT,2846.30,2466.3
+Fortaleza,CE,Sinop,MT,2661.01,2529.9
+Sinop,MT,Tauá,CE,2496.98,2421.0
+Cajazeiras,PB,Sinop,MT,2617.36,2575.3
+Guarabira,PB,Sinop,MT,3002.00,2886.5
+Mamanguape,PB,Sinop,MT,3044.05,2926.9
+Garanhuns,PE,Sinop,MT,2845.15,2749.6
+Nazaré da Mata,PE,Sinop,MT,3025.93,2872.4
+Petrolina,PE,Sinop,MT,2458.96,2519.2
+Recife,PE,Sinop,MT,3010.13,2853.4
+Sinop,MT,Teresina,PI,2070.88,2018.3
+Parnaíba,PI,Sinop,MT,2403.23,2299.1
+Itabaiana,SE,Sinop,MT,2780.61,2700.9
+Sinop,MT,São Cristóvão,SE,2762.75,2670.8
+Pau dos Ferros,RN,Sinop,MT,2739.44,2648.5
+Currais Novos,RN,Sinop,MT,2897.58,2821.9
+Mossoró,RN,Sinop,MT,2888.05,2721.9
+Assu,RN,Sinop,MT,2958.82,2791.8
+Natal,RN,Sinop,MT,3077.15,2959.2
+Sinop,MT,São Bernardo,MA,2289.60,2236.7
+Maceió,AL,Sinop,MT,3032.24,2893.3
+Salvador,BA,Sinop,MT,2581.68,2527.3
+Santo Antônio de Jesus,BA,Sinop,MT,2480.82,2452.4
+Rio Branco,AC,Sinop,MT,2017.62,1915.8
+Santarém,PA,Sinop,MT,1287.84,1160.8
+Araguaína,TO,Sinop,MT,1346.32,1466.8
+Ji-Paraná,RO,Sinop,MT,1136.16,1084.0
+Manaus,AM,Sinop,MT,2390.45,2522.4
+Macapá,AP,Sinop,MT,2008.24,3202.7
+Belém,PA,Sinop,MT,1899.24,1923.1
+Marabá,PA,Sinop,MT,1365.51,1460.7
+Sinop,MT,São Félix do Xingu,PA,1386.78,1510.7
+Sinop,MT,São Paulo,SP,1969.20,1727.5
+Sinop,MT,Vitória,ES,2533.41,2404.3
+Sinop,MT,Uberaba,MG,1593.58,1468.8
+Juiz de Fora,MG,Sinop,MT,2396.63,2087.2
+Assis,SP,Sinop,MT,1717.07,1528.9
+Rio de Janeiro,RJ,Sinop,MT,2379.48,2040.0
+Montes Claros,MG,Sinop,MT,2110.40,1842.6
+Sinop,MT,Uberlândia,MG,1485.65,1390.5
+Belo Horizonte,MG,Sinop,MT,2020.56,1885.9
+Seropédica,RJ,Sinop,MT,2307.80,1987.8
+Sinop,MT,São Gonçalo,RJ,2391.45,2057.5
+Cascavel,PR,Sinop,MT,1771.66,1656.1
+Londrina,PR,Sinop,MT,1775.81,1584.5
+Maringá,PR,Sinop,MT,1705.01,1542.6
+Porto Alegre,RS,Sinop,MT,2552.65,2321.7
+Florianópolis,SC,Sinop,MT,2427.10,2121.3
+Cornélio Procópio,PR,Sinop,MT,1781.50,1595.1
+Campo Grande,MS,Dourados,MS,224.97,206.2
+Dourados,MS,Vitória da Conquista,BA,2055.85,1579.8
+Dourados,MS,Ilhéus,BA,2319.18,1832.3
+Dourados,MS,Fortaleza,CE,3422.29,2699.3
+Dourados,MS,Tauá,CE,3099.22,2425.8
+Cajazeiras,PB,Dourados,MS,3310.22,2561.0
+Dourados,MS,Guarabira,PB,3330.37,2756.8
+Dourados,MS,Mamanguape,PB,3404.71,2737.1
+Dourados,MS,Garanhuns,PE,3057.06,2464.8
+Dourados,MS,Nazaré da Mata,PE,3286.68,2642.0
+Dourados,MS,Petrolina,PE,2818.67,2283.5
+Dourados,MS,Recife,PE,3248.66,2603.9
+Dourados,MS,Teresina,PI,2939.55,2309.0
+Dourados,MS,Parnaíba,PI,3261.89,2579.7
+Dourados,MS,Itabaiana,SE,2770.67,2235.7
+Dourados,MS,São Cristóvão,SE,2752.82,2205.5
+Dourados,MS,Pau dos Ferros,RN,3410.56,2652.5
+Currais Novos,RN,Dourados,MS,3325.73,2762.9
+Dourados,MS,Mossoró,RN,3562.87,2762.9
+Assu,RN,Dourados,MS,3604.63,2815.0
+Dourados,MS,Natal,RN,3528.84,2837.7
+Dourados,MS,São Bernardo,MA,3195.61,2551.1
+Dourados,MS,Maceió,AL,3022.31,2428.1
+Dourados,MS,Salvador,BA,2571.75,2062.0
+Dourados,MS,Santo Antônio de Jesus,BA,2395.62,1906.6
+Dourados,MS,Rio Branco,AC,2674.51,2655.3
+Dourados,MS,Santarém,PA,2651.73,2446.6
+Araguaína,TO,Dourados,MS,2228.96,1870.7
+Dourados,MS,Ji-Paraná,RO,1993.62,1854.8
+Dourados,MS,Manaus,AM,3247.92,3293.2
+Dourados,MS,Macapá,AP,3372.12,4488.5
+Belém,PA,Dourados,MS,3035.29,2574.8
+Dourados,MS,Marabá,PA,2501.56,2112.4
+Dourados,MS,São Félix do Xingu,PA,2481.07,2246.0
+Dourados,MS,São Paulo,SP,1016.26,729.6
+Dourados,MS,Vitória,ES,1873.69,1502.6
+Dourados,MS,Uberaba,MG,977.58,748.1
+Dourados,MS,Juiz de Fora,MG,1467.71,1103.3
+Assis,SP,Dourados,MS,584.11,438.2
+Dourados,MS,Rio de Janeiro,RJ,1450.57,1056.0
+Dourados,MS,Montes Claros,MG,1583.28,1208.7
+Dourados,MS,Uberlândia,MG,959.44,754.0
+Belo Horizonte,MG,Dourados,MS,1398.46,1077.5
+Dourados,MS,Seropédica,RJ,1378.88,1003.8
+Dourados,MS,São Gonçalo,RJ,1462.54,1073.6
+Cascavel,PR,Dourados,MS,410.94,374.5
+Dourados,MS,Londrina,PR,533.58,421.6
+Dourados,MS,Maringá,PR,458.53,371.1
+Dourados,MS,Porto Alegre,RS,1191.93,1040.1
+Dourados,MS,Florianópolis,SC,1180.62,949.8
+Cornélio Procópio,PR,Dourados,MS,572.93,455.5
+Campo Grande,MS,Vitória da Conquista,BA,1856.06,1444.2
+Campo Grande,MS,Ilhéus,BA,2119.40,1696.7
+Campo Grande,MS,Fortaleza,CE,3199.21,2497.3
+Campo Grande,MS,Tauá,CE,2876.14,2223.9
+Cajazeiras,PB,Campo Grande,MS,3087.14,2359.0
+Campo Grande,MS,Guarabira,PB,3130.59,2621.2
+Campo Grande,MS,Mamanguape,PB,3204.92,2601.5
+Campo Grande,MS,Garanhuns,PE,2857.27,2329.2
+Campo Grande,MS,Nazaré da Mata,PE,3086.89,2506.5
+Campo Grande,MS,Petrolina,PE,2587.48,2122.8
+Campo Grande,MS,Recife,PE,3048.87,2468.3
+Campo Grande,MS,Teresina,PI,2716.47,2107.1
+Campo Grande,MS,Parnaíba,PI,3038.81,2377.8
+Campo Grande,MS,Itabaiana,SE,2570.88,2100.1
+Campo Grande,MS,São Cristóvão,SE,2553.03,2070.0
+Campo Grande,MS,Pau dos Ferros,RN,3187.48,2450.5
+Campo Grande,MS,Currais Novos,RN,3367.37,2605.7
+Campo Grande,MS,Mossoró,RN,3339.79,2560.9
+Assu,RN,Campo Grande,MS,3381.56,2613.1
+Campo Grande,MS,Natal,RN,3329.05,2702.1
+Campo Grande,MS,São Bernardo,MA,2972.53,2349.1
+Campo Grande,MS,Maceió,AL,2822.52,2292.5
+Campo Grande,MS,Salvador,BA,2371.96,1926.4
+Campo Grande,MS,Santo Antônio de Jesus,BA,2195.84,1771.0
+Campo Grande,MS,Rio Branco,AC,2652.01,2484.7
+Campo Grande,MS,Santarém,PA,2428.65,2244.6
+Araguaína,TO,Campo Grande,MS,2005.89,1668.7
+Campo Grande,MS,Ji-Paraná,RO,1770.54,1652.8
+Campo Grande,MS,Manaus,AM,3024.84,3091.2
+Campo Grande,MS,Macapá,AP,3149.04,4286.5
+Belém,PA,Campo Grande,MS,2812.21,2372.8
+Campo Grande,MS,Marabá,PA,2278.48,1910.4
+Campo Grande,MS,São Félix do Xingu,PA,2257.99,2044.0
+Campo Grande,MS,São Paulo,SP,1009.72,736.8
+Campo Grande,MS,Vitória,ES,1867.16,1509.8
+Campo Grande,MS,Uberaba,MG,810.38,666.0
+Campo Grande,MS,Juiz de Fora,MG,1461.18,1110.5
+Assis,SP,Campo Grande,MS,577.57,445.5
+Campo Grande,MS,Rio de Janeiro,RJ,1444.03,1063.3
+Campo Grande,MS,Montes Claros,MG,1383.50,1073.1
+Campo Grande,MS,Uberlândia,MG,759.65,618.4
+Belo Horizonte,MG,Campo Grande,MS,1266.27,1015.6
+Campo Grande,MS,Seropédica,RJ,1372.34,1011.0
+Campo Grande,MS,São Gonçalo,RJ,1456.00,1080.8
+Campo Grande,MS,Cascavel,PR,632.16,572.7
+Campo Grande,MS,Londrina,PR,636.31,501.0
+Campo Grande,MS,Maringá,PR,565.52,459.2
+Campo Grande,MS,Porto Alegre,RS,1413.15,1238.3
+Campo Grande,MS,Florianópolis,SC,1287.60,1037.9
+Campo Grande,MS,Cornélio Procópio,PR,642.01,511.7
+Ilhéus,BA,Vitória da Conquista,BA,271.48,260.8
+Fortaleza,CE,Vitória da Conquista,BA,1586.85,1383.0
+Tauá,CE,Vitória da Conquista,BA,1263.79,1109.5
+Cajazeiras,PB,Vitória da Conquista,BA,1165.17,1031.3
+Guarabira,PB,Vitória da Conquista,BA,1274.96,1177.4
+Mamanguape,PB,Vitória da Conquista,BA,1349.29,1157.8
+Garanhuns,PE,Vitória da Conquista,BA,1001.64,885.4
+Nazaré da Mata,PE,Vitória da Conquista,BA,1231.26,1062.7
+Petrolina,PE,Vitória da Conquista,BA,763.25,704.1
+Recife,PE,Vitória da Conquista,BA,1193.24,1024.5
+Teresina,PI,Vitória da Conquista,BA,1401.11,1214.9
+Parnaíba,PI,Vitória da Conquista,BA,1723.45,1485.6
+Itabaiana,SE,Vitória da Conquista,BA,715.25,656.3
+São Cristóvão,SE,Vitória da Conquista,BA,697.40,626.2
+Pau dos Ferros,RN,Vitória da Conquista,BA,1265.51,1122.8
+Currais Novos,RN,Vitória da Conquista,BA,1270.31,1183.6
+Mossoró,RN,Vitória da Conquista,BA,1417.82,1233.2
+Assu,RN,Vitória da Conquista,BA,1366.21,1261.2
+Natal,RN,Vitória da Conquista,BA,1473.42,1258.3
+São Bernardo,MA,Vitória da Conquista,BA,1657.17,1456.9
+Maceió,AL,Vitória da Conquista,BA,966.89,848.7
+Salvador,BA,Vitória da Conquista,BA,516.33,482.7
+Santo Antônio de Jesus,BA,Vitória da Conquista,BA,340.20,327.2
+Rio Branco,AC,Vitória da Conquista,BA,4098.45,3614.4
+Santarém,PA,Vitória da Conquista,BA,2804.36,2441.6
+Araguaína,TO,Vitória da Conquista,BA,1654.37,1446.2
+Ji-Paraná,RO,Vitória da Conquista,BA,3216.98,2782.5
+Manaus,AM,Vitória da Conquista,BA,4471.28,4221.0
+Macapá,AP,Vitória da Conquista,BA,3530.74,4488.9
+Belém,PA,Vitória da Conquista,BA,2304.26,1991.3
+Marabá,PA,Vitória da Conquista,BA,1899.97,1640.7
+São Félix do Xingu,PA,Vitória da Conquista,BA,2057.70,1826.6
+São Paulo,SP,Vitória da Conquista,BA,1447.93,1176.3
+Vitória,ES,Vitória da Conquista,BA,866.60,795.4
+Uberaba,MG,Vitória da Conquista,BA,1118.07,869.6
+Juiz de Fora,MG,Vitória da Conquista,BA,973.59,918.7
+Assis,SP,Vitória da Conquista,BA,1601.51,1231.6
+Rio de Janeiro,RJ,Vitória da Conquista,BA,1121.44,1048.0
+Montes Claros,MG,Vitória da Conquista,BA,476.97,376.6
+Uberlândia,MG,Vitória da Conquista,BA,1096.78,827.6
+Belo Horizonte,MG,Vitória da Conquista,BA,887.86,729.4
+Seropédica,RJ,Vitória da Conquista,BA,1133.61,1057.2
+São Gonçalo,RJ,Vitória da Conquista,BA,1081.77,1061.0
+Cascavel,PR,Vitória da Conquista,BA,2065.61,1605.1
+Londrina,PR,Vitória da Conquista,BA,1744.14,1357.9
+Maringá,PR,Vitória da Conquista,BA,1800.78,1393.7
+Porto Alegre,RS,Vitória da Conquista,BA,2707.14,2042.3
+Florianópolis,SC,Vitória da Conquista,BA,2266.75,1722.8
+Cornélio Procópio,PR,Vitória da Conquista,BA,1712.58,1286.8
+Fortaleza,CE,Ilhéus,BA,1568.29,1368.9
+Ilhéus,BA,Tauá,CE,1245.23,1095.4
+Cajazeiras,PB,Ilhéus,BA,1013.57,991.4
+Guarabira,PB,Ilhéus,BA,1245.59,1111.8
+Ilhéus,BA,Mamanguape,PB,1267.71,1086.2
+Garanhuns,PE,Ilhéus,BA,920.06,813.8
+Ilhéus,BA,Nazaré da Mata,PE,1149.68,991.1
+Ilhéus,BA,Petrolina,PE,744.69,690.0
+Ilhéus,BA,Recife,PE,1111.66,952.9
+Ilhéus,BA,Teresina,PI,1382.55,1200.8
+Ilhéus,BA,Parnaíba,PI,1704.89,1471.5
+Ilhéus,BA,Itabaiana,SE,633.67,584.7
+Ilhéus,BA,São Cristóvão,SE,615.82,554.6
+Ilhéus,BA,Pau dos Ferros,RN,1113.91,1082.8
+Currais Novos,RN,Ilhéus,BA,1217.61,1140.3
+Ilhéus,BA,Mossoró,RN,1266.22,1193.3
+Assu,RN,Ilhéus,BA,1313.51,1218.0
+Ilhéus,BA,Natal,RN,1391.84,1186.7
+Ilhéus,BA,São Bernardo,MA,1638.61,1442.8
+Ilhéus,BA,Maceió,AL,885.31,777.2
+Ilhéus,BA,Salvador,BA,419.77,399.6
+Ilhéus,BA,Santo Antônio de Jesus,BA,262.80,253.8
+Ilhéus,BA,Rio Branco,AC,4363.08,3867.9
+Ilhéus,BA,Santarém,PA,3117.40,2658.7
+Araguaína,TO,Ilhéus,BA,1906.89,1672.9
+Ilhéus,BA,Ji-Paraná,RO,3481.62,3036.0
+Ilhéus,BA,Manaus,AM,4735.91,4474.5
+Ilhéus,BA,Macapá,AP,3843.78,4706.0
+Belém,PA,Ilhéus,BA,2285.70,1977.2
+Ilhéus,BA,Marabá,PA,2213.01,1857.8
+Ilhéus,BA,São Félix do Xingu,PA,2310.22,2053.3
+Ilhéus,BA,São Paulo,SP,1712.56,1429.8
+Ilhéus,BA,Vitória,ES,766.80,761.2
+Ilhéus,BA,Uberaba,MG,1382.70,1123.1
+Ilhéus,BA,Juiz de Fora,MG,1181.31,1164.5
+Assis,SP,Ilhéus,BA,1866.15,1485.1
+Ilhéus,BA,Rio de Janeiro,RJ,1282.45,1231.7
+Ilhéus,BA,Montes Claros,MG,741.60,630.1
+Ilhéus,BA,Uberlândia,MG,1361.42,1081.1
+Belo Horizonte,MG,Ilhéus,BA,1152.49,982.9
+Ilhéus,BA,Seropédica,RJ,1333.77,1272.2
+Ilhéus,BA,São Gonçalo,RJ,1242.86,1202.4
+Cascavel,PR,Ilhéus,BA,2330.24,1858.6
+Ilhéus,BA,Londrina,PR,2008.78,1611.4
+Ilhéus,BA,Maringá,PR,2065.41,1647.2
+Ilhéus,BA,Porto Alegre,RS,2971.78,2295.8
+Florianópolis,SC,Ilhéus,BA,2531.39,1976.4
+Cornélio Procópio,PR,Ilhéus,BA,1977.21,1540.3
+Fortaleza,CE,Tauá,CE,361.21,341.1
+Cajazeiras,PB,Fortaleza,CE,480.88,408.6
+Fortaleza,CE,Guarabira,PB,615.09,528.1
+Fortaleza,CE,Mamanguape,PB,589.03,550.8
+Fortaleza,CE,Garanhuns,PE,805.18,689.7
+Fortaleza,CE,Nazaré da Mata,PE,749.05,638.1
+Fortaleza,CE,Petrolina,PE,828.34,686.1
+Fortaleza,CE,Recife,PE,796.95,678.6
+Fortaleza,CE,Teresina,PI,595.85,517.9
+Fortaleza,CE,Parnaíba,PI,473.40,428.8
+Fortaleza,CE,Itabaiana,SE,1017.52,930.0
+Fortaleza,CE,São Cristóvão,SE,1107.40,957.9
+Fortaleza,CE,Pau dos Ferros,RN,380.45,316.7
+Currais Novos,RN,Fortaleza,CE,431.33,369.2
+Fortaleza,CE,Mossoró,RN,231.76,212.2
+Assu,RN,Fortaleza,CE,302.53,282.1
+Fortaleza,CE,Natal,RN,504.95,472.7
+Fortaleza,CE,São Bernardo,MA,552.23,501.5
+Fortaleza,CE,Maceió,AL,953.10,807.9
+Fortaleza,CE,Salvador,BA,1335.90,1119.9
+Fortaleza,CE,Santo Antônio de Jesus,BA,1298.04,1125.9
+Fortaleza,CE,Rio Branco,AC,4182.74,4147.3
+Fortaleza,CE,Santarém,PA,2334.89,1981.6
+Araguaína,TO,Fortaleza,CE,1319.78,1069.9
+Fortaleza,CE,Ji-Paraná,RO,3798.40,3613.8
+Fortaleza,CE,Manaus,AM,4157.64,4377.8
+Fortaleza,CE,Macapá,AP,3061.27,4029.0
+Belém,PA,Fortaleza,CE,1497.78,1298.9
+Fortaleza,CE,Marabá,PA,1430.50,1180.8
+Fortaleza,CE,São Félix do Xingu,PA,1879.49,1585.2
+Fortaleza,CE,São Paulo,SP,3129.35,2386.6
+Fortaleza,CE,Vitória,ES,2275.96,2088.6
+Fortaleza,CE,Uberaba,MG,2648.91,2046.5
+Fortaleza,CE,Juiz de Fora,MG,2560.83,2302.6
+Assis,SP,Fortaleza,CE,3085.99,2412.3
+Fortaleza,CE,Rio de Janeiro,RJ,2708.68,2431.9
+Fortaleza,CE,Montes Claros,MG,2064.21,1760.4
+Fortaleza,CE,Uberlândia,MG,2547.03,1973.3
+Belo Horizonte,MG,Fortaleza,CE,2475.10,2113.3
+Fortaleza,CE,Seropédica,RJ,2720.85,2441.1
+Fortaleza,CE,São Gonçalo,RJ,2669.01,2444.9
+Cascavel,PR,Fortaleza,CE,3534.30,2762.6
+Fortaleza,CE,Londrina,PR,3228.62,2538.6
+Fortaleza,CE,Maringá,PR,3269.46,2551.1
+Fortaleza,CE,Porto Alegre,RS,4236.84,3235.9
+Florianópolis,SC,Fortaleza,CE,3796.45,2916.4
+Cornélio Procópio,PR,Fortaleza,CE,3242.28,2480.3
+Cajazeiras,PB,Tauá,CE,301.81,318.9
+Guarabira,PB,Tauá,CE,723.85,700.3
+Mamanguape,PB,Tauá,CE,781.60,741.2
+Garanhuns,PE,Tauá,CE,669.27,604.5
+Nazaré da Mata,PE,Tauá,CE,850.05,727.3
+Petrolina,PE,Tauá,CE,504.40,411.9
+Recife,PE,Tauá,CE,834.25,708.3
+Tauá,CE,Teresina,PI,431.28,410.0
+Parnaíba,PI,Tauá,CE,508.23,464.4
+Itabaiana,SE,Tauá,CE,924.55,738.2
+São Cristóvão,SE,Tauá,CE,989.45,792.1
+Pau dos Ferros,RN,Tauá,CE,372.11,360.4
+Currais Novos,RN,Tauá,CE,614.33,560.5
+Mossoró,RN,Tauá,CE,476.79,455.2
+Assu,RN,Tauá,CE,545.95,519.3
+Natal,RN,Tauá,CE,793.91,697.7
+São Bernardo,MA,Tauá,CE,559.12,528.0
+Maceió,AL,Tauá,CE,844.46,775.4
+Salvador,BA,Tauá,CE,1011.96,845.6
+Santo Antônio de Jesus,BA,Tauá,CE,974.11,851.6
+Rio Branco,AC,Tauá,CE,4018.17,4039.4
+Santarém,PA,Tauá,CE,2170.32,1873.8
+Araguaína,TO,Tauá,CE,1155.21,962.0
+Ji-Paraná,RO,Tauá,CE,3964.01,3407.5
+Manaus,AM,Tauá,CE,3993.07,4269.9
+Macapá,AP,Tauá,CE,2896.70,3921.1
+Belém,PA,Tauá,CE,1333.21,1191.0
+Marabá,PA,Tauá,CE,1265.93,1072.9
+São Félix do Xingu,PA,Tauá,CE,1714.92,1477.3
+São Paulo,SP,Tauá,CE,2805.42,2112.4
+Tauá,CE,Vitória,ES,1952.02,1814.4
+Tauá,CE,Uberaba,MG,2324.97,1772.3
+Juiz de Fora,MG,Tauá,CE,2236.89,2028.3
+Assis,SP,Tauá,CE,2762.06,2138.1
+Rio de Janeiro,RJ,Tauá,CE,2384.75,2157.7
+Montes Claros,MG,Tauá,CE,1740.27,1486.2
+Tauá,CE,Uberlândia,MG,2223.10,1699.1
+Belo Horizonte,MG,Tauá,CE,2151.16,1839.1
+Seropédica,RJ,Tauá,CE,2396.91,2166.9
+São Gonçalo,RJ,Tauá,CE,2345.07,2170.6
+Cascavel,PR,Tauá,CE,3210.36,2488.3
+Londrina,PR,Tauá,CE,2904.69,2264.4
+Maringá,PR,Tauá,CE,2945.53,2276.9
+Porto Alegre,RS,Tauá,CE,3912.91,2961.7
+Florianópolis,SC,Tauá,CE,3472.52,2642.2
+Cornélio Procópio,PR,Tauá,CE,2918.34,2206.1
+Cajazeiras,PB,Guarabira,PB,422.26,382.4
+Cajazeiras,PB,Mamanguape,PB,480.01,423.3
+Cajazeiras,PB,Garanhuns,PE,419.05,370.5
+Cajazeiras,PB,Nazaré da Mata,PE,487.47,438.9
+Cajazeiras,PB,Petrolina,PE,402.19,329.6
+Cajazeiras,PB,Recife,PE,584.03,474.3
+Cajazeiras,PB,Teresina,PI,732.14,569.1
+Cajazeiras,PB,Parnaíba,PI,757.52,685.4
+Cajazeiras,PB,Itabaiana,SE,614.56,544.2
+Cajazeiras,PB,São Cristóvão,SE,663.93,595.2
+Cajazeiras,PB,Pau dos Ferros,RN,100.56,92.4
+Cajazeiras,PB,Currais Novos,RN,280.44,247.6
+Cajazeiras,PB,Mossoró,RN,252.86,202.8
+Assu,RN,Cajazeiras,PB,294.63,255.0
+Cajazeiras,PB,Natal,RN,460.01,384.8
+Cajazeiras,PB,São Bernardo,MA,808.40,749.0
+Cajazeiras,PB,Maceió,AL,594.24,541.3
+Cajazeiras,PB,Salvador,BA,781.16,740.2
+Cajazeiras,PB,Santo Antônio de Jesus,BA,769.42,751.1
+Cajazeiras,PB,Rio Branco,AC,4314.84,4192.7
+Cajazeiras,PB,Santarém,PA,2466.99,2027.0
+Araguaína,TO,Cajazeiras,PB,1300.09,1113.5
+Cajazeiras,PB,Ji-Paraná,RO,4174.59,3541.4
+Cajazeiras,PB,Manaus,AM,4289.75,4423.2
+Cajazeiras,PB,Macapá,AP,3193.37,4074.4
+Belém,PA,Cajazeiras,PB,1635.29,1345.6
+Cajazeiras,PB,Marabá,PA,1562.60,1226.2
+Cajazeiras,PB,São Félix do Xingu,PA,2011.59,1630.6
+Cajazeiras,PB,São Paulo,SP,2615.04,2207.4
+Cajazeiras,PB,Vitória,ES,1747.33,1713.8
+Cajazeiras,PB,Uberaba,MG,2285.19,1900.7
+Cajazeiras,PB,Juiz de Fora,MG,2140.71,1949.8
+Assis,SP,Cajazeiras,PB,2768.63,2262.8
+Cajazeiras,PB,Rio de Janeiro,RJ,2288.56,2079.2
+Cajazeiras,PB,Montes Claros,MG,1644.08,1407.7
+Cajazeiras,PB,Uberlândia,MG,2433.68,1832.9
+Belo Horizonte,MG,Cajazeiras,PB,2054.98,1760.6
+Cajazeiras,PB,Seropédica,RJ,2300.72,2088.4
+Cajazeiras,PB,São Gonçalo,RJ,2248.89,2092.1
+Cajazeiras,PB,Cascavel,PR,3420.94,2622.2
+Cajazeiras,PB,Londrina,PR,2911.26,2389.0
+Cajazeiras,PB,Maringá,PR,3156.11,2410.7
+Cajazeiras,PB,Porto Alegre,RS,3874.26,3073.5
+Cajazeiras,PB,Florianópolis,SC,3433.87,2754.0
+Cajazeiras,PB,Cornélio Procópio,PR,2879.70,2317.9
+Guarabira,PB,Mamanguape,PB,46.76,53.5
+Garanhuns,PE,Guarabira,PB,327.28,300.5
+Guarabira,PB,Nazaré da Mata,PE,130.51,128.1
+Guarabira,PB,Petrolina,PE,729.03,570.7
+Guarabira,PB,Recife,PE,195.13,181.9
+Guarabira,PB,Teresina,PI,1111.42,882.9
+Guarabira,PB,Parnaíba,PI,1084.31,939.0
+Guarabira,PB,Itabaiana,SE,642.96,585.3
+Guarabira,PB,São Cristóvão,SE,629.56,569.2
+Guarabira,PB,Pau dos Ferros,RN,381.91,360.8
+Currais Novos,RN,Guarabira,PB,183.57,158.3
+Guarabira,PB,Mossoró,RN,382.34,317.9
+Assu,RN,Guarabira,PB,279.91,264.1
+Guarabira,PB,Natal,RN,149.51,152.5
+Guarabira,PB,São Bernardo,MA,1163.14,1011.7
+Guarabira,PB,Maceió,AL,423.12,374.2
+Guarabira,PB,Salvador,BA,922.28,805.8
+Guarabira,PB,Santo Antônio de Jesus,BA,985.42,869.2
+Guarabira,PB,Rio Branco,AC,4694.13,4506.5
+Guarabira,PB,Santarém,PA,2846.28,2340.8
+Araguaína,TO,Guarabira,PB,1679.37,1427.3
+Guarabira,PB,Ji-Paraná,RO,4553.88,3855.1
+Guarabira,PB,Manaus,AM,4669.03,4736.9
+Guarabira,PB,Macapá,AP,3572.66,4388.1
+Belém,PA,Guarabira,PB,2014.58,1659.4
+Guarabira,PB,Marabá,PA,1941.89,1539.9
+Guarabira,PB,São Félix do Xingu,PA,2390.88,1944.4
+Guarabira,PB,São Paulo,SP,2716.75,2353.5
+Guarabira,PB,Vitória,ES,1963.34,1832.0
+Guarabira,PB,Uberaba,MG,2386.90,2046.8
+Guarabira,PB,Juiz de Fora,MG,2242.42,2095.9
+Assis,SP,Guarabira,PB,2870.34,2408.9
+Guarabira,PB,Rio de Janeiro,RJ,2390.27,2225.3
+Guarabira,PB,Montes Claros,MG,1745.79,1553.8
+Guarabira,PB,Uberlândia,MG,2365.61,2004.9
+Belo Horizonte,MG,Guarabira,PB,2156.69,1906.7
+Guarabira,PB,Seropédica,RJ,2402.43,2234.5
+Guarabira,PB,São Gonçalo,RJ,2350.60,2238.2
+Cascavel,PR,Guarabira,PB,3334.44,2782.4
+Guarabira,PB,Londrina,PR,3012.97,2535.2
+Guarabira,PB,Maringá,PR,3069.60,2570.9
+Guarabira,PB,Porto Alegre,RS,3975.97,3219.6
+Florianópolis,SC,Guarabira,PB,3535.58,2900.1
+Cornélio Procópio,PR,Guarabira,PB,2981.41,2464.0
+Garanhuns,PE,Mamanguape,PB,380.47,317.8
+Mamanguape,PB,Nazaré da Mata,PE,126.49,124.5
+Mamanguape,PB,Petrolina,PE,772.77,607.5
+Mamanguape,PB,Recife,PE,158.93,140.5
+Mamanguape,PB,Teresina,PI,1155.16,919.7
+Mamanguape,PB,Parnaíba,PI,1060.83,961.1
+Itabaiana,SE,Mamanguape,PB,678.35,559.3
+Mamanguape,PB,São Cristóvão,SE,664.95,543.2
+Mamanguape,PB,Pau dos Ferros,RN,472.09,392.8
+Currais Novos,RN,Mamanguape,PB,226.71,190.0
+Mamanguape,PB,Mossoró,RN,359.65,339.7
+Assu,RN,Mamanguape,PB,291.98,273.9
+Mamanguape,PB,Natal,RN,128.18,106.8
+Mamanguape,PB,São Bernardo,MA,1139.66,1033.9
+Maceió,AL,Mamanguape,PB,410.43,344.7
+Mamanguape,PB,Salvador,BA,957.67,779.8
+Mamanguape,PB,Santo Antônio de Jesus,BA,1020.81,843.2
+Mamanguape,PB,Rio Branco,AC,4737.86,4543.2
+Mamanguape,PB,Santarém,PA,2890.02,2377.6
+Araguaína,TO,Mamanguape,PB,1723.11,1464.0
+Ji-Paraná,RO,Mamanguape,PB,4429.06,3890.3
+Mamanguape,PB,Manaus,AM,4712.77,4773.7
+Macapá,AP,Mamanguape,PB,3616.39,4424.9
+Belém,PA,Mamanguape,PB,2058.31,1696.1
+Mamanguape,PB,Marabá,PA,1985.63,1576.7
+Mamanguape,PB,São Félix do Xingu,PA,2434.62,1981.1
+Mamanguape,PB,São Paulo,SP,2794.45,2330.4
+Mamanguape,PB,Vitória,ES,1998.73,1805.9
+Mamanguape,PB,Uberaba,MG,2464.59,2023.7
+Juiz de Fora,MG,Mamanguape,PB,2320.12,2072.8
+Assis,SP,Mamanguape,PB,2948.04,2385.7
+Mamanguape,PB,Rio de Janeiro,RJ,2467.97,2202.1
+Mamanguape,PB,Montes Claros,MG,1823.49,1530.6
+Mamanguape,PB,Uberlândia,MG,2443.31,1981.7
+Belo Horizonte,MG,Mamanguape,PB,2234.38,1883.5
+Mamanguape,PB,Seropédica,RJ,2480.13,2211.3
+Mamanguape,PB,São Gonçalo,RJ,2428.29,2215.1
+Cascavel,PR,Mamanguape,PB,3412.13,2759.2
+Londrina,PR,Mamanguape,PB,3090.67,2512.0
+Mamanguape,PB,Maringá,PR,3147.30,2547.8
+Mamanguape,PB,Porto Alegre,RS,4053.67,3196.4
+Florianópolis,SC,Mamanguape,PB,3613.28,2876.9
+Cornélio Procópio,PR,Mamanguape,PB,3059.11,2440.8
+Garanhuns,PE,Nazaré da Mata,PE,244.74,208.3
+Garanhuns,PE,Petrolina,PE,544.47,414.1
+Garanhuns,PE,Recife,PE,228.94,189.4
+Garanhuns,PE,Teresina,PI,960.21,743.9
+Garanhuns,PE,Parnaíba,PI,1247.14,1010.7
+Garanhuns,PE,Itabaiana,SE,316.13,285.7
+Garanhuns,PE,São Cristóvão,SE,302.73,269.6
+Garanhuns,PE,Pau dos Ferros,RN,474.38,452.4
+Currais Novos,RN,Garanhuns,PE,426.28,374.9
+Garanhuns,PE,Mossoró,RN,572.76,480.8
+Assu,RN,Garanhuns,PE,522.18,452.5
+Garanhuns,PE,Natal,RN,506.61,418.8
+Garanhuns,PE,São Bernardo,MA,1216.27,985.9
+Garanhuns,PE,Maceió,AL,176.25,173.2
+Garanhuns,PE,Salvador,BA,595.45,506.2
+Garanhuns,PE,Santo Antônio de Jesus,BA,658.59,569.6
+Garanhuns,PE,Rio Branco,AC,4542.91,4367.4
+Garanhuns,PE,Santarém,PA,2695.07,2201.7
+Araguaína,TO,Garanhuns,PE,1528.16,1288.2
+Garanhuns,PE,Ji-Paraná,RO,4066.84,3616.7
+Garanhuns,PE,Manaus,AM,4517.82,4597.9
+Garanhuns,PE,Macapá,AP,3421.44,4249.1
+Belém,PA,Garanhuns,PE,1863.36,1520.3
+Garanhuns,PE,Marabá,PA,1790.68,1400.9
+Garanhuns,PE,São Félix do Xingu,PA,2239.67,1805.3
+Garanhuns,PE,São Paulo,SP,2432.23,2056.8
+Garanhuns,PE,Vitória,ES,1636.51,1532.4
+Garanhuns,PE,Uberaba,MG,2102.38,1750.1
+Garanhuns,PE,Juiz de Fora,MG,1957.90,1799.2
+Assis,SP,Garanhuns,PE,2585.82,2112.1
+Garanhuns,PE,Rio de Janeiro,RJ,2105.75,1928.5
+Garanhuns,PE,Montes Claros,MG,1461.27,1257.0
+Garanhuns,PE,Uberlândia,MG,2081.09,1708.1
+Belo Horizonte,MG,Garanhuns,PE,1872.17,1609.9
+Garanhuns,PE,Seropédica,RJ,2117.91,1937.7
+Garanhuns,PE,São Gonçalo,RJ,2066.08,1941.5
+Cascavel,PR,Garanhuns,PE,3049.92,2485.6
+Garanhuns,PE,Londrina,PR,2728.45,2238.4
+Garanhuns,PE,Maringá,PR,2785.08,2274.2
+Garanhuns,PE,Porto Alegre,RS,3691.45,2922.8
+Florianópolis,SC,Garanhuns,PE,3251.06,2603.3
+Cornélio Procópio,PR,Garanhuns,PE,2696.89,2167.2
+Nazaré da Mata,PE,Petrolina,PE,725.41,539.5
+Nazaré da Mata,PE,Recife,PE,68.43,59.2
+Nazaré da Mata,PE,Teresina,PI,1141.15,869.3
+Nazaré da Mata,PE,Parnaíba,PI,1214.80,1050.6
+Itabaiana,SE,Nazaré da Mata,PE,561.86,464.6
+Nazaré da Mata,PE,São Cristóvão,SE,548.45,448.5
+Nazaré da Mata,PE,Pau dos Ferros,RN,471.30,434.0
+Currais Novos,RN,Nazaré da Mata,PE,313.98,287.7
+Mossoró,RN,Nazaré da Mata,PE,512.83,429.5
+Assu,RN,Nazaré da Mata,PE,413.56,393.3
+Natal,RN,Nazaré da Mata,PE,249.76,226.2
+Nazaré da Mata,PE,São Bernardo,MA,1397.21,1111.4
+Maceió,AL,Nazaré da Mata,PE,293.94,250.0
+Nazaré da Mata,PE,Salvador,BA,841.18,685.1
+Nazaré da Mata,PE,Santo Antônio de Jesus,BA,904.32,748.5
+Nazaré da Mata,PE,Rio Branco,AC,4723.85,4492.9
+Nazaré da Mata,PE,Santarém,PA,2876.01,2327.2
+Araguaína,TO,Nazaré da Mata,PE,1709.10,1413.7
+Ji-Paraná,RO,Nazaré da Mata,PE,4312.57,3795.6
+Manaus,AM,Nazaré da Mata,PE,4698.76,4723.3
+Macapá,AP,Nazaré da Mata,PE,3602.38,4374.6
+Belém,PA,Nazaré da Mata,PE,2044.30,1645.8
+Marabá,PA,Nazaré da Mata,PE,1971.62,1526.3
+Nazaré da Mata,PE,São Félix do Xingu,PA,2420.61,1930.8
+Nazaré da Mata,PE,São Paulo,SP,2677.96,2235.7
+Nazaré da Mata,PE,Vitória,ES,1882.24,1711.2
+Nazaré da Mata,PE,Uberaba,MG,2348.10,1929.0
+Juiz de Fora,MG,Nazaré da Mata,PE,2203.62,1978.1
+Assis,SP,Nazaré da Mata,PE,2831.55,2291.0
+Nazaré da Mata,PE,Rio de Janeiro,RJ,2351.47,2107.4
+Montes Claros,MG,Nazaré da Mata,PE,1707.00,1435.9
+Nazaré da Mata,PE,Uberlândia,MG,2326.82,1887.0
+Belo Horizonte,MG,Nazaré da Mata,PE,2117.89,1788.8
+Nazaré da Mata,PE,Seropédica,RJ,2363.64,2116.6
+Nazaré da Mata,PE,São Gonçalo,RJ,2311.80,2120.4
+Cascavel,PR,Nazaré da Mata,PE,3295.64,2664.5
+Londrina,PR,Nazaré da Mata,PE,2974.18,2417.3
+Maringá,PR,Nazaré da Mata,PE,3030.81,2453.1
+Nazaré da Mata,PE,Porto Alegre,RS,3937.18,3101.7
+Florianópolis,SC,Nazaré da Mata,PE,3496.79,2782.2
+Cornélio Procópio,PR,Nazaré da Mata,PE,2942.61,2346.1
+Petrolina,PE,Recife,PE,709.64,518.7
+Petrolina,PE,Teresina,PI,641.19,516.1
+Parnaíba,PI,Petrolina,PE,963.53,786.8
+Itabaiana,SE,Petrolina,PE,425.96,332.6
+Petrolina,PE,São Cristóvão,SE,490.86,386.5
+Pau dos Ferros,RN,Petrolina,PE,502.57,420.7
+Currais Novos,RN,Petrolina,PE,668.73,548.6
+Mossoró,RN,Petrolina,PE,654.88,531.1
+Assu,RN,Petrolina,PE,696.64,583.2
+Natal,RN,Petrolina,PE,848.30,685.8
+Petrolina,PE,São Bernardo,MA,897.25,758.1
+Maceió,AL,Petrolina,PE,670.61,559.2
+Petrolina,PE,Salvador,BA,513.37,440.0
+Petrolina,PE,Santo Antônio de Jesus,BA,475.52,446.0
+Petrolina,PE,Rio Branco,AC,4223.89,4139.6
+Petrolina,PE,Santarém,PA,2376.04,1974.0
+Araguaína,TO,Petrolina,PE,1141.50,1056.9
+Ji-Paraná,RO,Petrolina,PE,3676.01,3306.9
+Manaus,AM,Petrolina,PE,4198.80,4370.1
+Macapá,AP,Petrolina,PE,3102.42,4021.3
+Belém,PA,Petrolina,PE,1544.34,1292.5
+Marabá,PA,Petrolina,PE,1471.65,1173.1
+Petrolina,PE,São Félix do Xingu,PA,1920.65,1577.6
+Petrolina,PE,São Paulo,SP,2212.64,1880.3
+Petrolina,PE,Vitória,ES,1453.44,1408.8
+Petrolina,PE,Uberaba,MG,1882.79,1573.6
+Juiz de Fora,MG,Petrolina,PE,1738.31,1622.7
+Assis,SP,Petrolina,PE,2366.23,1935.7
+Petrolina,PE,Rio de Janeiro,RJ,1886.16,1752.1
+Montes Claros,MG,Petrolina,PE,1241.68,1080.6
+Petrolina,PE,Uberlândia,MG,1861.50,1531.7
+Belo Horizonte,MG,Petrolina,PE,1652.58,1433.5
+Petrolina,PE,Seropédica,RJ,1898.32,1761.3
+Petrolina,PE,São Gonçalo,RJ,1846.49,1765.0
+Cascavel,PR,Petrolina,PE,2830.33,2309.2
+Londrina,PR,Petrolina,PE,2508.86,2061.9
+Maringá,PR,Petrolina,PE,2565.49,2097.7
+Petrolina,PE,Porto Alegre,RS,3471.86,2746.4
+Florianópolis,SC,Petrolina,PE,3031.47,2426.9
+Cornélio Procópio,PR,Petrolina,PE,2477.30,1990.8
+Recife,PE,Teresina,PI,1124.78,848.5
+Parnaíba,PI,Recife,PE,1265.63,1087.1
+Itabaiana,SE,Recife,PE,522.28,426.3
+Recife,PE,São Cristóvão,SE,508.88,410.1
+Pau dos Ferros,RN,Recife,PE,522.12,470.5
+Currais Novos,RN,Recife,PE,383.22,325.8
+Mossoró,RN,Recife,PE,563.66,466.1
+Assu,RN,Recife,PE,448.50,409.8
+Natal,RN,Recife,PE,284.70,242.6
+Recife,PE,São Bernardo,MA,1380.84,1090.5
+Maceió,AL,Recife,PE,254.36,211.6
+Recife,PE,Salvador,BA,801.60,646.8
+Recife,PE,Santo Antônio de Jesus,BA,864.74,710.1
+Recife,PE,Rio Branco,AC,4707.48,4472.0
+Recife,PE,Santarém,PA,2859.64,2306.3
+Araguaína,TO,Recife,PE,1692.73,1392.8
+Ji-Paraná,RO,Recife,PE,4272.99,3757.3
+Manaus,AM,Recife,PE,4682.39,4702.5
+Macapá,AP,Recife,PE,3586.01,4353.7
+Belém,PA,Recife,PE,2027.93,1624.9
+Marabá,PA,Recife,PE,1955.25,1505.5
+Recife,PE,São Félix do Xingu,PA,2404.24,1909.9
+Recife,PE,São Paulo,SP,2638.38,2197.3
+Recife,PE,Vitória,ES,1842.66,1672.9
+Recife,PE,Uberaba,MG,2308.52,1890.6
+Juiz de Fora,MG,Recife,PE,2164.05,1939.7
+Assis,SP,Recife,PE,2791.97,2252.7
+Recife,PE,Rio de Janeiro,RJ,2311.90,2069.1
+Montes Claros,MG,Recife,PE,1667.42,1397.6
+Recife,PE,Uberlândia,MG,2287.24,1848.7
+Belo Horizonte,MG,Recife,PE,2078.31,1750.5
+Recife,PE,Seropédica,RJ,2324.06,2078.3
+Recife,PE,São Gonçalo,RJ,2272.22,2082.0
+Cascavel,PR,Recife,PE,3256.06,2626.2
+Londrina,PR,Recife,PE,2934.60,2379.0
+Maringá,PR,Recife,PE,2991.23,2414.8
+Porto Alegre,RS,Recife,PE,3897.60,3063.4
+Florianópolis,SC,Recife,PE,3457.21,2743.9
+Cornélio Procópio,PR,Recife,PE,2903.04,2307.8
+Parnaíba,PI,Teresina,PI,335.75,287.0
+Itabaiana,SE,Teresina,PI,1062.08,844.4
+São Cristóvão,SE,Teresina,PI,1126.98,898.3
+Pau dos Ferros,RN,Teresina,PI,671.96,636.4
+Currais Novos,RN,Teresina,PI,1013.05,818.1
+Mossoró,RN,Teresina,PI,820.57,709.8
+Assu,RN,Teresina,PI,891.34,779.7
+Natal,RN,Teresina,PI,1192.63,955.3
+São Bernardo,MA,Teresina,PI,256.80,243.6
+Maceió,AL,Teresina,PI,1135.81,916.6
+Salvador,BA,Teresina,PI,1149.49,951.8
+Santo Antônio de Jesus,BA,Teresina,PI,1111.64,957.8
+Rio Branco,AC,Teresina,PI,3591.83,3636.6
+Santarém,PA,Teresina,PI,1743.98,1470.9
+Araguaína,TO,Teresina,PI,728.88,559.1
+Ji-Paraná,RO,Teresina,PI,3207.49,3103.1
+Manaus,AM,Teresina,PI,3566.74,3867.0
+Macapá,AP,Teresina,PI,2470.36,3518.3
+Belém,PA,Teresina,PI,903.16,784.1
+Marabá,PA,Teresina,PI,839.59,670.0
+São Félix do Xingu,PA,Teresina,PI,1288.59,1074.5
+São Paulo,SP,Teresina,PI,2645.83,1996.3
+Teresina,PI,Vitória,ES,2089.55,1920.6
+Teresina,PI,Uberaba,MG,2165.39,1656.2
+Juiz de Fora,MG,Teresina,PI,2397.15,1988.0
+Assis,SP,Teresina,PI,2602.47,2022.0
+Rio de Janeiro,RJ,Teresina,PI,2584.85,2132.0
+Montes Claros,MG,Teresina,PI,1734.74,1407.6
+Teresina,PI,Uberlândia,MG,2063.51,1583.0
+Belo Horizonte,MG,Teresina,PI,2145.64,1760.4
+Seropédica,RJ,Teresina,PI,2570.10,2138.6
+São Gonçalo,RJ,Teresina,PI,2596.95,2150.5
+Cascavel,PR,Teresina,PI,3050.78,2372.2
+Londrina,PR,Teresina,PI,2745.10,2148.3
+Maringá,PR,Teresina,PI,2785.94,2160.8
+Porto Alegre,RS,Teresina,PI,3753.32,2845.6
+Florianópolis,SC,Teresina,PI,3312.93,2526.1
+Cornélio Procópio,PR,Teresina,PI,2758.76,2090.0
+Itabaiana,SE,Parnaíba,PI,1384.89,1115.4
+Parnaíba,PI,São Cristóvão,SE,1449.79,1169.3
+Parnaíba,PI,Pau dos Ferros,RN,731.44,674.7
+Currais Novos,RN,Parnaíba,PI,901.89,778.9
+Mossoró,RN,Parnaíba,PI,702.33,622.0
+Assu,RN,Parnaíba,PI,773.09,691.9
+Natal,RN,Parnaíba,PI,975.52,882.5
+Parnaíba,PI,São Bernardo,MA,116.15,115.2
+Maceió,AL,Parnaíba,PI,1421.41,1181.9
+Parnaíba,PI,Salvador,BA,1472.30,1222.9
+Parnaíba,PI,Santo Antônio de Jesus,BA,1434.45,1228.9
+Parnaíba,PI,Rio Branco,AC,3924.20,3917.4
+Parnaíba,PI,Santarém,PA,2076.35,1751.8
+Araguaína,TO,Parnaíba,PI,1061.24,840.0
+Ji-Paraná,RO,Parnaíba,PI,3539.86,3383.9
+Manaus,AM,Parnaíba,PI,3899.10,4147.9
+Macapá,AP,Parnaíba,PI,2802.73,3799.1
+Belém,PA,Parnaíba,PI,1069.03,938.4
+Marabá,PA,Parnaíba,PI,1171.96,950.9
+Parnaíba,PI,São Félix do Xingu,PA,1620.95,1355.4
+Parnaíba,PI,São Paulo,SP,2968.64,2267.3
+Parnaíba,PI,Vitória,ES,2412.36,2191.6
+Parnaíba,PI,Uberaba,MG,2488.19,1927.2
+Juiz de Fora,MG,Parnaíba,PI,2719.96,2259.0
+Assis,SP,Parnaíba,PI,2925.28,2293.0
+Parnaíba,PI,Rio de Janeiro,RJ,2907.66,2403.1
+Montes Claros,MG,Parnaíba,PI,2057.55,1678.6
+Parnaíba,PI,Uberlândia,MG,2386.32,1854.1
+Belo Horizonte,MG,Parnaíba,PI,2468.44,2031.5
+Parnaíba,PI,Seropédica,RJ,2892.91,2409.6
+Parnaíba,PI,São Gonçalo,RJ,2919.75,2421.5
+Cascavel,PR,Parnaíba,PI,3373.58,2643.3
+Londrina,PR,Parnaíba,PI,3067.91,2419.3
+Maringá,PR,Parnaíba,PI,3108.75,2431.9
+Parnaíba,PI,Porto Alegre,RS,4076.13,3116.6
+Florianópolis,SC,Parnaíba,PI,3635.74,2797.2
+Cornélio Procópio,PR,Parnaíba,PI,3081.56,2361.1
+Itabaiana,SE,São Cristóvão,SE,66.80,60.8
+Itabaiana,SE,Pau dos Ferros,RN,707.43,632.3
+Currais Novos,RN,Itabaiana,SE,681.75,619.9
+Itabaiana,SE,Mossoró,RN,828.23,725.8
+Assu,RN,Itabaiana,SE,777.65,697.6
+Itabaiana,SE,Natal,RN,805.12,663.3
+Itabaiana,SE,São Bernardo,MA,1318.80,1083.4
+Itabaiana,SE,Maceió,AL,298.59,253.7
+Itabaiana,SE,Salvador,BA,359.52,297.4
+Itabaiana,SE,Santo Antônio de Jesus,BA,389.62,345.7
+Itabaiana,SE,Rio Branco,AC,4679.33,4224.7
+Itabaiana,SE,Santarém,PA,2797.60,2299.2
+Araguaína,TO,Itabaiana,SE,1563.05,1382.2
+Itabaiana,SE,Ji-Paraná,RO,3797.86,3392.9
+Itabaiana,SE,Manaus,AM,4620.35,4695.4
+Itabaiana,SE,Macapá,AP,3523.97,4346.6
+Belém,PA,Itabaiana,SE,1965.89,1617.8
+Itabaiana,SE,Marabá,PA,1893.21,1498.4
+Itabaiana,SE,São Félix do Xingu,PA,2342.20,1902.8
+Itabaiana,SE,São Paulo,SP,2163.26,1832.9
+Itabaiana,SE,Vitória,ES,1367.53,1308.5
+Itabaiana,SE,Uberaba,MG,1833.40,1526.2
+Itabaiana,SE,Juiz de Fora,MG,1688.92,1575.3
+Assis,SP,Itabaiana,SE,2316.84,1888.2
+Itabaiana,SE,Rio de Janeiro,RJ,1836.77,1704.6
+Itabaiana,SE,Montes Claros,MG,1192.30,1033.2
+Itabaiana,SE,Uberlândia,MG,1812.11,1484.2
+Belo Horizonte,MG,Itabaiana,SE,1603.19,1386.1
+Itabaiana,SE,Seropédica,RJ,1848.94,1713.9
+Itabaiana,SE,São Gonçalo,RJ,1797.10,1717.6
+Cascavel,PR,Itabaiana,SE,2780.94,2261.7
+Itabaiana,SE,Londrina,PR,2459.47,2014.5
+Itabaiana,SE,Maringá,PR,2516.11,2050.3
+Itabaiana,SE,Porto Alegre,RS,3422.47,2699.0
+Florianópolis,SC,Itabaiana,SE,2982.08,2379.5
+Cornélio Procópio,PR,Itabaiana,SE,2427.91,1943.4
+Pau dos Ferros,RN,São Cristóvão,SE,756.79,686.9
+Currais Novos,RN,São Cristóvão,SE,745.03,649.0
+Mossoró,RN,São Cristóvão,SE,891.51,754.9
+Assu,RN,São Cristóvão,SE,840.93,726.7
+Natal,RN,São Cristóvão,SE,790.66,647.4
+São Bernardo,MA,São Cristóvão,SE,1383.53,1140.6
+Maceió,AL,São Cristóvão,SE,284.12,237.8
+Salvador,BA,São Cristóvão,SE,310.45,254.3
+Santo Antônio de Jesus,BA,São Cristóvão,SE,373.59,317.6
+Rio Branco,AC,São Cristóvão,SE,4663.30,4196.7
+Santarém,PA,São Cristóvão,SE,2862.32,2356.4
+Araguaína,TO,São Cristóvão,SE,1627.78,1439.4
+Ji-Paraná,RO,São Cristóvão,SE,3781.83,3364.8
+Manaus,AM,São Cristóvão,SE,4685.08,4752.6
+Macapá,AP,São Cristóvão,SE,3588.70,4403.8
+Belém,PA,São Cristóvão,SE,2030.62,1675.0
+Marabá,PA,São Cristóvão,SE,1957.93,1555.6
+São Cristóvão,SE,São Félix do Xingu,PA,2406.93,1960.0
+São Cristóvão,SE,São Paulo,SP,2147.23,1804.8
+São Cristóvão,SE,Vitória,ES,1351.50,1280.4
+São Cristóvão,SE,Uberaba,MG,1817.37,1498.2
+Juiz de Fora,MG,São Cristóvão,SE,1672.89,1547.2
+Assis,SP,São Cristóvão,SE,2300.81,1860.2
+Rio de Janeiro,RJ,São Cristóvão,SE,1820.74,1676.6
+Montes Claros,MG,São Cristóvão,SE,1176.27,1005.1
+São Cristóvão,SE,Uberlândia,MG,1796.08,1456.2
+Belo Horizonte,MG,São Cristóvão,SE,1587.16,1358.0
+Seropédica,RJ,São Cristóvão,SE,1832.91,1685.8
+São Cristóvão,SE,São Gonçalo,RJ,1781.07,1689.6
+Cascavel,PR,São Cristóvão,SE,2764.91,2233.7
+Londrina,PR,São Cristóvão,SE,2443.44,1986.5
+Maringá,PR,São Cristóvão,SE,2500.08,2022.3
+Porto Alegre,RS,São Cristóvão,SE,3406.44,2670.9
+Florianópolis,SC,São Cristóvão,SE,2966.05,2351.4
+Cornélio Procópio,PR,São Cristóvão,SE,2411.88,1915.3
+Currais Novos,RN,Pau dos Ferros,RN,245.56,203.2
+Mossoró,RN,Pau dos Ferros,RN,152.33,110.7
+Assu,RN,Pau dos Ferros,RN,194.10,162.8
+Natal,RN,Pau dos Ferros,RN,425.13,340.4
+Pau dos Ferros,RN,São Bernardo,MA,782.80,738.5
+Maceió,AL,Pau dos Ferros,RN,678.99,603.4
+Pau dos Ferros,RN,Salvador,BA,881.36,831.5
+Pau dos Ferros,RN,Santo Antônio de Jesus,BA,869.63,842.4
+Pau dos Ferros,RN,Rio Branco,AC,4260.35,4266.7
+Pau dos Ferros,RN,Santarém,PA,2412.51,2101.0
+Araguaína,TO,Pau dos Ferros,RN,1397.40,1189.3
+Ji-Paraná,RO,Pau dos Ferros,RN,4274.80,3632.6
+Manaus,AM,Pau dos Ferros,RN,4235.26,4497.1
+Macapá,AP,Pau dos Ferros,RN,3138.88,4148.4
+Belém,PA,Pau dos Ferros,RN,1575.39,1418.2
+Marabá,PA,Pau dos Ferros,RN,1508.12,1300.1
+Pau dos Ferros,RN,São Félix do Xingu,PA,1957.11,1704.6
+Pau dos Ferros,RN,São Paulo,SP,2715.25,2298.7
+Pau dos Ferros,RN,Vitória,ES,1847.54,1805.1
+Pau dos Ferros,RN,Uberaba,MG,2385.39,1992.0
+Juiz de Fora,MG,Pau dos Ferros,RN,2240.91,2041.1
+Assis,SP,Pau dos Ferros,RN,2868.84,2354.0
+Pau dos Ferros,RN,Rio de Janeiro,RJ,2388.77,2170.4
+Montes Claros,MG,Pau dos Ferros,RN,1744.29,1499.0
+Pau dos Ferros,RN,Uberlândia,MG,2533.89,1924.2
+Belo Horizonte,MG,Pau dos Ferros,RN,2155.18,1851.8
+Pau dos Ferros,RN,Seropédica,RJ,2400.93,2179.6
+Pau dos Ferros,RN,São Gonçalo,RJ,2349.09,2183.4
+Cascavel,PR,Pau dos Ferros,RN,3521.15,2713.4
+Londrina,PR,Pau dos Ferros,RN,3011.47,2480.3
+Maringá,PR,Pau dos Ferros,RN,3256.32,2502.0
+Pau dos Ferros,RN,Porto Alegre,RS,3974.47,3164.7
+Florianópolis,SC,Pau dos Ferros,RN,3534.08,2845.3
+Cornélio Procópio,PR,Pau dos Ferros,RN,2979.90,2409.2
+Currais Novos,RN,Mossoró,RN,199.08,160.3
+Assu,RN,Currais Novos,RN,138.55,128.9
+Currais Novos,RN,Natal,RN,179.58,137.2
+Currais Novos,RN,São Bernardo,MA,979.88,854.0
+Currais Novos,RN,Maceió,AL,550.44,482.6
+Currais Novos,RN,Salvador,BA,1021.62,880.6
+Currais Novos,RN,Santo Antônio de Jesus,BA,973.48,899.9
+Currais Novos,RN,Rio Branco,AC,4595.02,4439.4
+Currais Novos,RN,Santarém,PA,2747.17,2273.8
+Araguaína,TO,Currais Novos,RN,1580.26,1360.2
+Currais Novos,RN,Ji-Paraná,RO,4454.77,3788.1
+Currais Novos,RN,Manaus,AM,4569.92,4669.9
+Currais Novos,RN,Macapá,AP,3473.55,4321.1
+Belém,PA,Currais Novos,RN,1915.46,1592.3
+Currais Novos,RN,Marabá,PA,1842.78,1472.9
+Currais Novos,RN,São Félix do Xingu,PA,2291.77,1877.3
+Currais Novos,RN,São Paulo,SP,2717.76,2358.6
+Currais Novos,RN,Vitória,ES,1951.40,1862.6
+Currais Novos,RN,Uberaba,MG,2387.90,2051.9
+Currais Novos,RN,Juiz de Fora,MG,2243.42,2101.0
+Assis,SP,Currais Novos,RN,2871.35,2413.9
+Currais Novos,RN,Rio de Janeiro,RJ,2391.28,2230.3
+Currais Novos,RN,Montes Claros,MG,1746.80,1558.9
+Currais Novos,RN,Uberlândia,MG,2366.62,2009.9
+Belo Horizonte,MG,Currais Novos,RN,2157.69,1911.8
+Currais Novos,RN,Seropédica,RJ,2403.44,2239.6
+Currais Novos,RN,São Gonçalo,RJ,2351.60,2243.3
+Cascavel,PR,Currais Novos,RN,3335.44,2787.4
+Currais Novos,RN,Londrina,PR,3013.98,2540.2
+Currais Novos,RN,Maringá,PR,3070.61,2576.0
+Currais Novos,RN,Porto Alegre,RS,3976.98,3224.7
+Currais Novos,RN,Florianópolis,SC,3536.59,2905.2
+Cornélio Procópio,PR,Currais Novos,RN,2982.41,2469.1
+Assu,RN,Mossoró,RN,71.05,70.5
+Mossoró,RN,Natal,RN,273.47,261.2
+Mossoró,RN,São Bernardo,MA,779.31,694.2
+Maceió,AL,Mossoró,RN,719.76,597.3
+Mossoró,RN,Salvador,BA,1033.46,942.6
+Mossoró,RN,Santo Antônio de Jesus,BA,1021.72,953.4
+Mossoró,RN,Rio Branco,AC,4409.81,4340.0
+Mossoró,RN,Santarém,PA,2561.97,2174.3
+Araguaína,TO,Mossoró,RN,1546.86,1262.6
+Ji-Paraná,RO,Mossoró,RN,4426.90,3743.7
+Manaus,AM,Mossoró,RN,4384.72,4570.5
+Macapá,AP,Mossoró,RN,3288.34,4221.7
+Belém,PA,Mossoró,RN,1724.85,1491.6
+Marabá,PA,Mossoró,RN,1657.58,1373.5
+Mossoró,RN,São Félix do Xingu,PA,2106.57,1777.9
+Mossoró,RN,São Paulo,SP,2867.35,2409.8
+Mossoró,RN,Vitória,ES,1999.64,1916.2
+Mossoró,RN,Uberaba,MG,2537.49,2103.1
+Juiz de Fora,MG,Mossoró,RN,2393.01,2152.2
+Assis,SP,Mossoró,RN,3020.94,2465.1
+Mossoró,RN,Rio de Janeiro,RJ,2540.86,2281.5
+Montes Claros,MG,Mossoró,RN,1896.39,1610.0
+Mossoró,RN,Uberlândia,MG,2685.98,2035.3
+Belo Horizonte,MG,Mossoró,RN,2307.28,1962.9
+Mossoró,RN,Seropédica,RJ,2553.03,2290.7
+Mossoró,RN,São Gonçalo,RJ,2501.19,2294.5
+Cascavel,PR,Mossoró,RN,3673.25,2824.5
+Londrina,PR,Mossoró,RN,3163.57,2591.4
+Maringá,PR,Mossoró,RN,3408.42,2613.1
+Mossoró,RN,Porto Alegre,RS,4126.56,3275.8
+Florianópolis,SC,Mossoró,RN,3686.17,2956.3
+Cornélio Procópio,PR,Mossoró,RN,3132.00,2520.3
+Assu,RN,Natal,RN,206.11,195.1
+Assu,RN,São Bernardo,MA,851.08,763.9
+Assu,RN,Maceió,AL,669.95,570.4
+Assu,RN,Salvador,BA,1116.98,957.0
+Assu,RN,Santo Antônio de Jesus,BA,1068.85,976.3
+Assu,RN,Rio Branco,AC,4481.59,4409.7
+Assu,RN,Santarém,PA,2633.74,2244.0
+Araguaína,TO,Assu,RN,1618.63,1332.3
+Assu,RN,Ji-Paraná,RO,4468.67,3795.1
+Assu,RN,Manaus,AM,4456.50,4640.1
+Assu,RN,Macapá,AP,3360.12,4291.4
+Assu,RN,Belém,PA,1796.63,1561.2
+Assu,RN,Marabá,PA,1729.35,1443.2
+Assu,RN,São Félix do Xingu,PA,2178.34,1847.6
+Assu,RN,São Paulo,SP,2813.12,2435.0
+Assu,RN,Vitória,ES,2046.76,1939.0
+Assu,RN,Uberaba,MG,2483.27,2128.3
+Assu,RN,Juiz de Fora,MG,2338.79,2177.4
+Assis,SP,Assu,RN,2966.71,2490.3
+Assu,RN,Rio de Janeiro,RJ,2486.64,2306.7
+Assu,RN,Montes Claros,MG,1842.16,1635.3
+Assu,RN,Uberlândia,MG,2461.98,2086.3
+Assu,RN,Belo Horizonte,MG,2253.06,1988.2
+Assu,RN,Seropédica,RJ,2498.80,2316.0
+Assu,RN,São Gonçalo,RJ,2446.97,2319.7
+Assu,RN,Cascavel,PR,3430.81,2863.8
+Assu,RN,Londrina,PR,3109.34,2616.6
+Assu,RN,Maringá,PR,3165.97,2652.4
+Assu,RN,Porto Alegre,RS,4072.34,3301.1
+Assu,RN,Florianópolis,SC,3631.95,2981.6
+Assu,RN,Cornélio Procópio,PR,3077.78,2545.5
+Natal,RN,São Bernardo,MA,1057.59,957.3
+Maceió,AL,Natal,RN,534.90,446.0
+Natal,RN,Salvador,BA,1082.14,881.1
+Natal,RN,Santo Antônio de Jesus,BA,1145.28,944.5
+Natal,RN,Rio Branco,AC,4778.35,4578.8
+Natal,RN,Santarém,PA,2930.50,2413.1
+Araguaína,TO,Natal,RN,1763.60,1499.6
+Ji-Paraná,RO,Natal,RN,4638.10,3927.4
+Manaus,AM,Natal,RN,4753.25,4809.2
+Macapá,AP,Natal,RN,3656.88,4460.5
+Belém,PA,Natal,RN,2098.80,1731.7
+Marabá,PA,Natal,RN,2026.11,1612.2
+Natal,RN,São Félix do Xingu,PA,2475.10,2016.7
+Natal,RN,São Paulo,SP,2918.92,2431.7
+Natal,RN,Vitória,ES,2123.20,1907.2
+Natal,RN,Uberaba,MG,2589.07,2125.0
+Juiz de Fora,MG,Natal,RN,2444.59,2174.1
+Assis,SP,Natal,RN,3072.51,2487.0
+Natal,RN,Rio de Janeiro,RJ,2592.44,2303.4
+Montes Claros,MG,Natal,RN,1947.96,1631.9
+Natal,RN,Uberlândia,MG,2567.78,2083.0
+Belo Horizonte,MG,Natal,RN,2358.85,1984.8
+Natal,RN,Seropédica,RJ,2604.60,2312.6
+Natal,RN,São Gonçalo,RJ,2552.77,2316.4
+Cascavel,PR,Natal,RN,3536.61,2860.5
+Londrina,PR,Natal,RN,3215.14,2613.3
+Maringá,PR,Natal,RN,3271.77,2649.1
+Natal,RN,Porto Alegre,RS,4178.14,3297.7
+Florianópolis,SC,Natal,RN,3737.75,2978.2
+Cornélio Procópio,PR,Natal,RN,3183.58,2542.1
+Maceió,AL,São Bernardo,MA,1392.66,1158.7
+Salvador,BA,São Bernardo,MA,1406.34,1193.9
+Santo Antônio de Jesus,BA,São Bernardo,MA,1368.49,1199.9
+Rio Branco,AC,São Bernardo,MA,3717.62,3824.0
+Santarém,PA,São Bernardo,MA,1869.77,1658.4
+Araguaína,TO,São Bernardo,MA,946.56,776.4
+Ji-Paraná,RO,São Bernardo,MA,3425.18,3320.4
+Manaus,AM,São Bernardo,MA,3692.52,4054.5
+Macapá,AP,São Bernardo,MA,2596.15,3705.7
+Belém,PA,São Bernardo,MA,953.72,825.6
+Marabá,PA,São Bernardo,MA,963.33,857.2
+São Bernardo,MA,São Félix do Xingu,PA,1454.72,1285.2
+São Bernardo,MA,São Paulo,SP,2902.68,2238.4
+São Bernardo,MA,Vitória,ES,2346.40,2162.7
+São Bernardo,MA,Uberaba,MG,2422.23,1898.3
+Juiz de Fora,MG,São Bernardo,MA,2654.00,2230.1
+Assis,SP,São Bernardo,MA,2859.32,2264.1
+Rio de Janeiro,RJ,São Bernardo,MA,2841.70,2374.1
+Montes Claros,MG,São Bernardo,MA,1991.59,1649.7
+São Bernardo,MA,Uberlândia,MG,2320.36,1825.1
+Belo Horizonte,MG,São Bernardo,MA,2402.48,2002.5
+Seropédica,RJ,São Bernardo,MA,2826.95,2380.7
+São Bernardo,MA,São Gonçalo,RJ,2853.79,2392.6
+Cascavel,PR,São Bernardo,MA,3307.62,2614.3
+Londrina,PR,São Bernardo,MA,3001.95,2390.4
+Maringá,PR,São Bernardo,MA,3042.79,2402.9
+Porto Alegre,RS,São Bernardo,MA,4010.17,3087.7
+Florianópolis,SC,São Bernardo,MA,3569.78,2768.2
+Cornélio Procópio,PR,São Bernardo,MA,3015.60,2332.1
+Maceió,AL,Salvador,BA,577.76,471.4
+Maceió,AL,Santo Antônio de Jesus,BA,640.90,534.7
+Maceió,AL,Rio Branco,AC,4930.61,4413.8
+Maceió,AL,Santarém,PA,2868.19,2372.4
+Araguaína,TO,Maceió,AL,1701.29,1458.9
+Ji-Paraná,RO,Maceió,AL,4049.15,3581.9
+Maceió,AL,Manaus,AM,4690.94,4768.5
+Macapá,AP,Maceió,AL,3594.57,4419.8
+Belém,PA,Maceió,AL,2036.49,1691.0
+Maceió,AL,Marabá,PA,1963.80,1571.5
+Maceió,AL,São Félix do Xingu,PA,2412.79,1976.0
+Maceió,AL,São Paulo,SP,2414.54,2021.9
+Maceió,AL,Vitória,ES,1618.81,1497.5
+Maceió,AL,Uberaba,MG,2084.68,1715.2
+Juiz de Fora,MG,Maceió,AL,1940.20,1764.3
+Assis,SP,Maceió,AL,2568.13,2077.3
+Maceió,AL,Rio de Janeiro,RJ,2088.05,1893.7
+Maceió,AL,Montes Claros,MG,1443.58,1222.2
+Maceió,AL,Uberlândia,MG,2063.39,1673.3
+Belo Horizonte,MG,Maceió,AL,1854.47,1575.1
+Maceió,AL,Seropédica,RJ,2100.22,1902.9
+Maceió,AL,São Gonçalo,RJ,2048.38,1906.6
+Cascavel,PR,Maceió,AL,3032.22,2450.8
+Londrina,PR,Maceió,AL,2710.76,2203.6
+Maceió,AL,Maringá,PR,2767.39,2239.3
+Maceió,AL,Porto Alegre,RS,3673.75,2888.0
+Florianópolis,SC,Maceió,AL,3233.36,2568.5
+Cornélio Procópio,PR,Maceió,AL,2679.19,2132.4
+Salvador,BA,Santo Antônio de Jesus,BA,178.09,165.2
+Rio Branco,AC,Salvador,BA,4478.11,4048.7
+Salvador,BA,Santarém,PA,2881.14,2404.2
+Araguaína,TO,Salvador,BA,1646.60,1487.2
+Ji-Paraná,RO,Salvador,BA,3596.65,3216.8
+Manaus,AM,Salvador,BA,4850.94,4655.2
+Macapá,AP,Salvador,BA,3607.52,4451.6
+Belém,PA,Salvador,BA,2049.44,1722.8
+Marabá,PA,Salvador,BA,1976.75,1603.3
+Salvador,BA,São Félix do Xingu,PA,2215.80,1919.5
+Salvador,BA,São Paulo,SP,1962.04,1656.8
+Salvador,BA,Vitória,ES,1159.76,1125.9
+Salvador,BA,Uberaba,MG,1632.18,1350.1
+Juiz de Fora,MG,Salvador,BA,1487.70,1399.2
+Assis,SP,Salvador,BA,2115.62,1712.2
+Rio de Janeiro,RJ,Salvador,BA,1635.55,1528.6
+Montes Claros,MG,Salvador,BA,991.08,857.1
+Salvador,BA,Uberlândia,MG,1610.89,1308.2
+Belo Horizonte,MG,Salvador,BA,1401.97,1210.0
+Salvador,BA,Seropédica,RJ,1647.72,1537.8
+Salvador,BA,São Gonçalo,RJ,1595.88,1541.5
+Cascavel,PR,Salvador,BA,2579.72,2085.7
+Londrina,PR,Salvador,BA,2258.25,1838.4
+Maringá,PR,Salvador,BA,2314.89,1874.2
+Porto Alegre,RS,Salvador,BA,3221.25,2522.9
+Florianópolis,SC,Salvador,BA,2780.86,2203.4
+Cornélio Procópio,PR,Salvador,BA,2226.69,1767.3
+Rio Branco,AC,Santo Antônio de Jesus,BA,4438.26,3941.9
+Santarém,PA,Santo Antônio de Jesus,BA,2845.68,2413.0
+Araguaína,TO,Santo Antônio de Jesus,BA,1713.19,1465.6
+Ji-Paraná,RO,Santo Antônio de Jesus,BA,3556.79,3110.0
+Manaus,AM,Santo Antônio de Jesus,BA,4811.09,4548.4
+Macapá,AP,Santo Antônio de Jesus,BA,3572.06,4460.3
+Belém,PA,Santo Antônio de Jesus,BA,2013.98,1731.5
+Marabá,PA,Santo Antônio de Jesus,BA,1941.29,1612.1
+Santo Antônio de Jesus,BA,São Félix do Xingu,PA,2116.52,1846.0
+Santo Antônio de Jesus,BA,São Paulo,SP,1787.73,1503.7
+Santo Antônio de Jesus,BA,Vitória,ES,979.58,966.7
+Santo Antônio de Jesus,BA,Uberaba,MG,1457.88,1197.1
+Juiz de Fora,MG,Santo Antônio de Jesus,BA,1313.40,1246.1
+Assis,SP,Santo Antônio de Jesus,BA,1941.32,1559.1
+Rio de Janeiro,RJ,Santo Antônio de Jesus,BA,1461.25,1375.5
+Montes Claros,MG,Santo Antônio de Jesus,BA,816.77,704.0
+Santo Antônio de Jesus,BA,Uberlândia,MG,1436.59,1155.1
+Belo Horizonte,MG,Santo Antônio de Jesus,BA,1227.67,1056.9
+Santo Antônio de Jesus,BA,Seropédica,RJ,1473.41,1384.7
+Santo Antônio de Jesus,BA,São Gonçalo,RJ,1421.58,1388.5
+Cascavel,PR,Santo Antônio de Jesus,BA,2405.42,1932.6
+Londrina,PR,Santo Antônio de Jesus,BA,2083.95,1685.4
+Maringá,PR,Santo Antônio de Jesus,BA,2140.59,1721.2
+Porto Alegre,RS,Santo Antônio de Jesus,BA,3046.95,2369.8
+Florianópolis,SC,Santo Antônio de Jesus,BA,2606.56,2050.3
+Cornélio Procópio,PR,Santo Antônio de Jesus,BA,2052.39,1614.2
+Rio Branco,AC,Santarém,PA,2130.06,2394.1
+Araguaína,TO,Rio Branco,AC,3027.54,3213.2
+Ji-Paraná,RO,Rio Branco,AC,883.61,840.1
+Manaus,AM,Rio Branco,AC,1389.30,1568.9
+Macapá,AP,Rio Branco,AC,2850.45,4436.0
+Belém,PA,Rio Branco,AC,3056.73,3323.4
+Marabá,PA,Rio Branco,AC,2751.92,2966.5
+Rio Branco,AC,São Félix do Xingu,PA,3246.91,3397.9
+Rio Branco,AC,São Paulo,SP,3481.76,3126.9
+Rio Branco,AC,Vitória,ES,4045.97,3803.7
+Rio Branco,AC,Uberaba,MG,3106.15,2868.2
+Juiz de Fora,MG,Rio Branco,AC,3909.20,3486.6
+Assis,SP,Rio Branco,AC,3229.64,2928.3
+Rio Branco,AC,Rio de Janeiro,RJ,3892.05,3439.4
+Montes Claros,MG,Rio Branco,AC,3622.97,3242.1
+Rio Branco,AC,Uberlândia,MG,2998.21,2790.0
+Belo Horizonte,MG,Rio Branco,AC,3533.13,3285.3
+Rio Branco,AC,Seropédica,RJ,3820.36,3387.2
+Rio Branco,AC,São Gonçalo,RJ,3904.02,3456.9
+Cascavel,PR,Rio Branco,AC,3084.71,3046.5
+Londrina,PR,Rio Branco,AC,3288.37,2983.9
+Maringá,PR,Rio Branco,AC,3217.58,2942.0
+Porto Alegre,RS,Rio Branco,AC,4271.22,3696.2
+Florianópolis,SC,Rio Branco,AC,3939.67,3520.7
+Cornélio Procópio,PR,Rio Branco,AC,3294.07,2994.6
+Araguaína,TO,Santarém,PA,1180.82,1048.8
+Ji-Paraná,RO,Santarém,PA,1788.72,2209.9
+Manaus,AM,Santarém,PA,2106.05,2625.8
+Macapá,AP,Santarém,PA,727.79,2050.2
+Belém,PA,Santarém,PA,1210.01,1159.0
+Marabá,PA,Santarém,PA,905.20,802.2
+Santarém,PA,São Félix do Xingu,PA,1400.19,1233.6
+Santarém,PA,São Paulo,SP,3233.40,2733.0
+Santarém,PA,Vitória,ES,3610.20,3177.7
+Santarém,PA,Uberaba,MG,2799.37,2397.8
+Juiz de Fora,MG,Santarém,PA,3260.09,2935.0
+Assis,SP,Santarém,PA,3111.25,2683.5
+Rio de Janeiro,RJ,Santarém,PA,3643.69,3045.5
+Montes Claros,MG,Santarém,PA,2776.20,2443.0
+Santarém,PA,Uberlândia,MG,2691.43,2319.6
+Belo Horizonte,MG,Santarém,PA,3008.58,2707.4
+Santarém,PA,Seropédica,RJ,3572.01,2993.3
+Santarém,PA,São Gonçalo,RJ,3655.66,3063.0
+Cascavel,PR,Santarém,PA,3058.76,2816.3
+Londrina,PR,Santarém,PA,3062.91,2744.7
+Maringá,PR,Santarém,PA,2992.12,2702.8
+Porto Alegre,RS,Santarém,PA,3839.75,3481.9
+Florianópolis,SC,Santarém,PA,3847.33,3251.9
+Cornélio Procópio,PR,Santarém,PA,3068.61,2755.4
+Araguaína,TO,Ji-Paraná,RO,2481.58,2550.0
+Araguaína,TO,Manaus,AM,3003.60,3444.7
+Araguaína,TO,Macapá,AP,1907.22,3095.9
+Araguaína,TO,Belém,PA,810.19,710.1
+Araguaína,TO,Marabá,PA,276.45,247.7
+Araguaína,TO,São Félix do Xingu,PA,639.92,582.2
+Araguaína,TO,São Paulo,SP,2056.74,1690.8
+Araguaína,TO,Vitória,ES,2452.48,2176.3
+Araguaína,TO,Uberaba,MG,1622.70,1355.7
+Araguaína,TO,Juiz de Fora,MG,2083.42,1892.8
+Araguaína,TO,Assis,SP,1934.58,1641.3
+Araguaína,TO,Rio de Janeiro,RJ,2467.02,2003.3
+Araguaína,TO,Montes Claros,MG,1618.47,1441.6
+Araguaína,TO,Uberlândia,MG,1514.76,1277.4
+Araguaína,TO,Belo Horizonte,MG,1831.91,1665.2
+Araguaína,TO,Seropédica,RJ,2395.34,1951.1
+Araguaína,TO,São Gonçalo,RJ,2478.99,2020.8
+Araguaína,TO,Cascavel,PR,2382.88,1991.6
+Araguaína,TO,Londrina,PR,2077.21,1767.6
+Araguaína,TO,Maringá,PR,2118.05,1780.2
+Araguaína,TO,Porto Alegre,RS,3111.05,2529.2
+Araguaína,TO,Florianópolis,SC,2670.66,2209.7
+Araguaína,TO,Cornélio Procópio,PR,2028.51,1719.4
+Ji-Paraná,RO,Manaus,AM,1256.40,1447.1
+Ji-Paraná,RO,Macapá,AP,2508.38,4251.0
+Belém,PA,Ji-Paraná,RO,3035.57,3007.4
+Ji-Paraná,RO,Marabá,PA,2501.84,2545.0
+Ji-Paraná,RO,São Félix do Xingu,PA,2523.12,2595.0
+Ji-Paraná,RO,São Paulo,SP,2601.03,2296.3
+Ji-Paraná,RO,Vitória,ES,3165.24,2973.0
+Ji-Paraná,RO,Uberaba,MG,2225.41,2037.6
+Ji-Paraná,RO,Juiz de Fora,MG,3028.46,2656.0
+Assis,SP,Ji-Paraná,RO,2348.90,2097.6
+Ji-Paraná,RO,Rio de Janeiro,RJ,3011.31,2608.8
+Ji-Paraná,RO,Montes Claros,MG,2742.23,2411.4
+Ji-Paraná,RO,Uberlândia,MG,2117.48,1959.3
+Belo Horizonte,MG,Ji-Paraná,RO,2652.39,2454.7
+Ji-Paraná,RO,Seropédica,RJ,2939.63,2556.5
+Ji-Paraná,RO,São Gonçalo,RJ,3023.28,2626.3
+Cascavel,PR,Ji-Paraná,RO,2403.49,2224.9
+Ji-Paraná,RO,Londrina,PR,2407.64,2153.2
+Ji-Paraná,RO,Maringá,PR,2336.84,2111.4
+Ji-Paraná,RO,Porto Alegre,RS,3184.48,2890.5
+Florianópolis,SC,Ji-Paraná,RO,3058.93,2690.1
+Cornélio Procópio,PR,Ji-Paraná,RO,2413.33,2163.9
+Macapá,AP,Manaus,AM,3008.31,3152.0
+Belém,PA,Manaus,AM,3034.09,3554.7
+Manaus,AM,Marabá,PA,2729.28,3197.8
+Manaus,AM,São Félix do Xingu,PA,3224.27,3629.2
+Manaus,AM,São Paulo,SP,3856.35,3734.5
+Manaus,AM,Vitória,ES,4420.57,4411.3
+Manaus,AM,Uberaba,MG,3480.74,3475.8
+Juiz de Fora,MG,Manaus,AM,4283.79,4094.2
+Assis,SP,Manaus,AM,3604.23,3535.9
+Manaus,AM,Rio de Janeiro,RJ,4266.64,4047.0
+Manaus,AM,Montes Claros,MG,3997.56,3849.7
+Manaus,AM,Uberlândia,MG,3372.81,3397.6
+Belo Horizonte,MG,Manaus,AM,3907.72,3893.0
+Manaus,AM,Seropédica,RJ,4194.96,3994.8
+Manaus,AM,São Gonçalo,RJ,4278.61,4064.6
+Cascavel,PR,Manaus,AM,3658.82,3663.1
+Londrina,PR,Manaus,AM,3662.97,3591.5
+Manaus,AM,Maringá,PR,3592.17,3549.6
+Manaus,AM,Porto Alegre,RS,4439.81,4328.7
+Florianópolis,SC,Manaus,AM,4314.26,4128.3
+Cornélio Procópio,PR,Manaus,AM,3668.66,3602.2
+Belém,PA,Macapá,AP,1937.74,3208.6
+Macapá,AP,Marabá,PA,1632.93,2851.8
+Macapá,AP,São Félix do Xingu,PA,2127.93,3283.1
+Macapá,AP,São Paulo,SP,3961.14,4782.5
+Macapá,AP,Vitória,ES,4337.94,5227.3
+Macapá,AP,Uberaba,MG,3527.10,4447.4
+Juiz de Fora,MG,Macapá,AP,3987.83,4984.5
+Assis,SP,Macapá,AP,3838.98,4733.1
+Macapá,AP,Rio de Janeiro,RJ,4371.43,5095.0
+Macapá,AP,Montes Claros,MG,3503.93,4492.6
+Macapá,AP,Uberlândia,MG,3419.16,4369.1
+Belo Horizonte,MG,Macapá,AP,3736.31,4757.0
+Macapá,AP,Seropédica,RJ,4299.74,5042.8
+Macapá,AP,São Gonçalo,RJ,4383.40,5112.6
+Cascavel,PR,Macapá,AP,3780.09,4860.7
+Londrina,PR,Macapá,AP,3784.24,4789.0
+Macapá,AP,Maringá,PR,3713.44,4747.2
+Macapá,AP,Porto Alegre,RS,4561.08,5526.3
+Florianópolis,SC,Macapá,AP,4575.06,5301.5
+Cornélio Procópio,PR,Macapá,AP,3789.93,4799.7
+Belém,PA,Marabá,PA,538.53,466.4
+Belém,PA,São Félix do Xingu,PA,1029.92,894.4
+Belém,PA,São Paulo,SP,2863.13,2393.9
+Belém,PA,Vitória,ES,2991.25,2693.9
+Belém,PA,Uberaba,MG,2429.09,2058.7
+Belém,PA,Juiz de Fora,MG,2889.82,2595.8
+Assis,SP,Belém,PA,2740.97,2344.4
+Belém,PA,Rio de Janeiro,RJ,3273.42,2706.4
+Belém,PA,Montes Claros,MG,2312.82,2083.2
+Belém,PA,Uberlândia,MG,2321.16,1980.5
+Belo Horizonte,MG,Belém,PA,2638.30,2368.3
+Belém,PA,Seropédica,RJ,3201.73,2654.1
+Belém,PA,São Gonçalo,RJ,3285.39,2723.9
+Belém,PA,Cascavel,PR,3189.28,2694.7
+Belém,PA,Londrina,PR,2883.60,2470.7
+Belém,PA,Maringá,PR,2924.44,2483.2
+Belém,PA,Porto Alegre,RS,3917.44,3232.3
+Belém,PA,Florianópolis,SC,3477.05,2912.8
+Belém,PA,Cornélio Procópio,PR,2834.91,2422.4
+Marabá,PA,São Félix do Xingu,PA,495.93,433.6
+Marabá,PA,São Paulo,SP,2329.14,1933.1
+Marabá,PA,Vitória,ES,2705.94,2377.8
+Marabá,PA,Uberaba,MG,1895.10,1597.9
+Juiz de Fora,MG,Marabá,PA,2355.83,2135.0
+Assis,SP,Marabá,PA,2206.99,1883.6
+Marabá,PA,Rio de Janeiro,RJ,2739.43,2245.6
+Marabá,PA,Montes Claros,MG,1871.94,1643.1
+Marabá,PA,Uberlândia,MG,1787.17,1519.7
+Belo Horizonte,MG,Marabá,PA,2104.31,1907.5
+Marabá,PA,Seropédica,RJ,2667.74,2193.3
+Marabá,PA,São Gonçalo,RJ,2751.40,2263.1
+Cascavel,PR,Marabá,PA,2655.29,2233.8
+Londrina,PR,Marabá,PA,2349.62,2009.9
+Marabá,PA,Maringá,PR,2390.46,2022.4
+Marabá,PA,Porto Alegre,RS,3383.46,2771.5
+Florianópolis,SC,Marabá,PA,2943.07,2452.0
+Cornélio Procópio,PR,Marabá,PA,2300.92,1961.6
+São Félix do Xingu,PA,São Paulo,SP,2459.84,2070.1
+São Félix do Xingu,PA,Vitória,ES,2855.58,2555.6
+São Félix do Xingu,PA,Uberaba,MG,2025.80,1735.0
+Juiz de Fora,MG,São Félix do Xingu,PA,2486.53,2272.1
+Assis,SP,São Félix do Xingu,PA,2337.68,2020.6
+Rio de Janeiro,RJ,São Félix do Xingu,PA,2870.13,2382.6
+Montes Claros,MG,São Félix do Xingu,PA,2021.58,1820.9
+São Félix do Xingu,PA,Uberlândia,MG,1917.87,1656.7
+Belo Horizonte,MG,São Félix do Xingu,PA,2235.01,2044.5
+Seropédica,RJ,São Félix do Xingu,PA,2798.44,2330.4
+São Félix do Xingu,PA,São Gonçalo,RJ,2882.10,2400.1
+Cascavel,PR,São Félix do Xingu,PA,2785.99,2370.9
+Londrina,PR,São Félix do Xingu,PA,2480.32,2146.9
+Maringá,PR,São Félix do Xingu,PA,2521.16,2159.5
+Porto Alegre,RS,São Félix do Xingu,PA,3514.16,2908.5
+Florianópolis,SC,São Félix do Xingu,PA,3073.77,2589.0
+Cornélio Procópio,PR,São Félix do Xingu,PA,2431.62,2098.7
+São Paulo,SP,Vitória,ES,865.91,787.9
+São Paulo,SP,Uberaba,MG,479.60,346.0
+Juiz de Fora,MG,São Paulo,SP,459.93,388.6
+Assis,SP,São Paulo,SP,435.59,297.7
+Rio de Janeiro,RJ,São Paulo,SP,442.78,341.4
+Montes Claros,MG,São Paulo,SP,984.04,810.9
+São Paulo,SP,Uberlândia,MG,587.51,424.4
+Belo Horizonte,MG,São Paulo,SP,582.73,471.7
+Seropédica,RJ,São Paulo,SP,371.10,289.2
+São Gonçalo,RJ,São Paulo,SP,454.75,358.9
+Cascavel,PR,São Paulo,SP,910.80,675.4
+Londrina,PR,São Paulo,SP,556.10,420.2
+Maringá,PR,São Paulo,SP,646.38,466.7
+Porto Alegre,RS,São Paulo,SP,1130.97,881.5
+Florianópolis,SC,São Paulo,SP,690.58,562.0
+Cornélio Procópio,PR,São Paulo,SP,471.37,334.0
+Uberaba,MG,Vitória,ES,987.35,973.7
+Juiz de Fora,MG,Vitória,ES,456.81,464.6
+Assis,SP,Vitória,ES,1297.45,1070.2
+Rio de Janeiro,RJ,Vitória,ES,526.87,490.9
+Montes Claros,MG,Vitória,ES,845.01,745.3
+Uberlândia,MG,Vitória,ES,1048.84,1018.2
+Belo Horizonte,MG,Vitória,ES,515.43,527.7
+Seropédica,RJ,Vitória,ES,578.20,531.4
+São Gonçalo,RJ,Vitória,ES,487.28,461.6
+Cascavel,PR,Vitória,ES,1772.67,1447.8
+Londrina,PR,Vitória,ES,1417.96,1192.7
+Maringá,PR,Vitória,ES,1508.24,1239.2
+Porto Alegre,RS,Vitória,ES,2005.39,1660.6
+Florianópolis,SC,Vitória,ES,1565.00,1341.1
+Cornélio Procópio,PR,Vitória,ES,1333.24,1106.5
+Juiz de Fora,MG,Uberaba,MG,747.86,631.5
+Assis,SP,Uberaba,MG,504.75,381.9
+Rio de Janeiro,RJ,Uberaba,MG,891.04,659.2
+Montes Claros,MG,Uberaba,MG,645.95,497.7
+Uberaba,MG,Uberlândia,MG,107.33,83.8
+Belo Horizonte,MG,Uberaba,MG,476.01,455.0
+Seropédica,RJ,Uberaba,MG,819.35,606.9
+São Gonçalo,RJ,Uberaba,MG,903.00,676.7
+Cascavel,PR,Uberaba,MG,949.34,746.0
+Londrina,PR,Uberaba,MG,647.38,508.2
+Maringá,PR,Uberaba,MG,684.51,534.5
+Porto Alegre,RS,Uberaba,MG,1588.23,1196.0
+Florianópolis,SC,Uberaba,MG,1147.84,876.5
+Cornélio Procópio,PR,Uberaba,MG,593.67,440.4
+Assis,SP,Juiz de Fora,MG,886.21,670.8
+Juiz de Fora,MG,Rio de Janeiro,RJ,191.37,160.0
+Juiz de Fora,MG,Montes Claros,MG,674.11,591.9
+Juiz de Fora,MG,Uberlândia,MG,854.72,710.6
+Belo Horizonte,MG,Juiz de Fora,MG,259.45,242.1
+Juiz de Fora,MG,Seropédica,RJ,176.62,166.6
+Juiz de Fora,MG,São Gonçalo,RJ,203.46,178.4
+Cascavel,PR,Juiz de Fora,MG,1361.42,1048.5
+Juiz de Fora,MG,Londrina,PR,1006.72,793.4
+Juiz de Fora,MG,Maringá,PR,1097.00,839.9
+Juiz de Fora,MG,Porto Alegre,RS,1594.15,1261.3
+Florianópolis,SC,Juiz de Fora,MG,1153.76,941.8
+Cornélio Procópio,PR,Juiz de Fora,MG,921.99,707.1
+Assis,SP,Rio de Janeiro,RJ,869.83,625.1
+Assis,SP,Montes Claros,MG,1128.59,858.9
+Assis,SP,Uberlândia,MG,539.64,444.3
+Assis,SP,Belo Horizonte,MG,850.61,663.8
+Assis,SP,Seropédica,RJ,798.15,572.8
+Assis,SP,São Gonçalo,RJ,881.80,642.6
+Assis,SP,Cascavel,PR,475.16,382.8
+Assis,SP,Londrina,PR,144.30,131.8
+Assis,SP,Maringá,PR,210.74,174.2
+Assis,SP,Porto Alegre,RS,1159.16,933.4
+Assis,SP,Florianópolis,SC,750.08,617.0
+Assis,SP,Cornélio Procópio,PR,95.61,83.6
+Montes Claros,MG,Rio de Janeiro,RJ,849.14,721.6
+Rio de Janeiro,RJ,Uberlândia,MG,983.51,717.6
+Belo Horizonte,MG,Rio de Janeiro,RJ,434.48,371.8
+Rio de Janeiro,RJ,Seropédica,RJ,70.45,57.6
+Rio de Janeiro,RJ,São Gonçalo,RJ,35.37,38.7
+Cascavel,PR,Rio de Janeiro,RJ,1331.77,982.7
+Londrina,PR,Rio de Janeiro,RJ,977.06,727.6
+Maringá,PR,Rio de Janeiro,RJ,1067.35,774.1
+Porto Alegre,RS,Rio de Janeiro,RJ,1564.50,1195.5
+Florianópolis,SC,Rio de Janeiro,RJ,1124.11,876.0
+Cornélio Procópio,PR,Rio de Janeiro,RJ,892.34,641.4
+Montes Claros,MG,Uberlândia,MG,624.70,456.4
+Belo Horizonte,MG,Montes Claros,MG,422.15,362.8
+Montes Claros,MG,Seropédica,RJ,846.61,741.0
+Montes Claros,MG,São Gonçalo,RJ,873.46,752.8
+Cascavel,PR,Montes Claros,MG,1593.53,1233.9
+Londrina,PR,Montes Claros,MG,1272.06,986.7
+Maringá,PR,Montes Claros,MG,1328.70,1022.5
+Montes Claros,MG,Porto Alegre,RS,2235.06,1671.1
+Florianópolis,SC,Montes Claros,MG,1794.67,1351.7
+Cornélio Procópio,PR,Montes Claros,MG,1240.50,915.6
+Belo Horizonte,MG,Uberlândia,MG,534.84,500.2
+Seropédica,RJ,Uberlândia,MG,924.46,681.0
+São Gonçalo,RJ,Uberlândia,MG,1008.11,750.8
+Cascavel,PR,Uberlândia,MG,987.81,793.2
+Londrina,PR,Uberlândia,MG,682.14,569.2
+Maringá,PR,Uberlândia,MG,722.98,581.8
+Porto Alegre,RS,Uberlândia,MG,1693.34,1270.1
+Florianópolis,SC,Uberlândia,MG,1252.95,950.6
+Cornélio Procópio,PR,Uberlândia,MG,698.78,514.5
+Belo Horizonte,MG,Seropédica,RJ,433.00,390.8
+Belo Horizonte,MG,São Gonçalo,RJ,459.84,402.7
+Belo Horizonte,MG,Cascavel,PR,1324.00,1041.1
+Belo Horizonte,MG,Londrina,PR,993.15,790.1
+Belo Horizonte,MG,Maringá,PR,1059.58,832.5
+Belo Horizonte,MG,Porto Alegre,RS,1703.24,1339.3
+Belo Horizonte,MG,Florianópolis,SC,1262.85,1019.8
+Belo Horizonte,MG,Cornélio Procópio,PR,933.89,718.4
+Seropédica,RJ,São Gonçalo,RJ,91.87,83.9
+Cascavel,PR,Seropédica,RJ,1273.55,941.9
+Londrina,PR,Seropédica,RJ,918.85,686.8
+Maringá,PR,Seropédica,RJ,1009.13,733.3
+Porto Alegre,RS,Seropédica,RJ,1506.28,1154.7
+Florianópolis,SC,Seropédica,RJ,1065.89,835.2
+Cornélio Procópio,PR,Seropédica,RJ,834.12,600.6
+Cascavel,PR,São Gonçalo,RJ,1357.12,1010.6
+Londrina,PR,São Gonçalo,RJ,1002.41,755.5
+Maringá,PR,São Gonçalo,RJ,1092.70,802.0
+Porto Alegre,RS,São Gonçalo,RJ,1589.85,1223.4
+Florianópolis,SC,São Gonçalo,RJ,1149.45,903.9
+Cornélio Procópio,PR,São Gonçalo,RJ,917.69,669.3
+Cascavel,PR,Londrina,PR,390.87,318.8
+Cascavel,PR,Maringá,PR,272.43,216.1
+Cascavel,PR,Porto Alegre,RS,792.25,677.0
+Cascavel,PR,Florianópolis,SC,788.55,660.1
+Cascavel,PR,Cornélio Procópio,PR,434.95,357.9
+Londrina,PR,Maringá,PR,119.80,108.5
+Londrina,PR,Porto Alegre,RS,1042.53,865.2
+Florianópolis,SC,Londrina,PR,665.98,556.6
+Cornélio Procópio,PR,Londrina,PR,86.31,87.7
+Maringá,PR,Porto Alegre,RS,1055.54,886.5
+Florianópolis,SC,Maringá,PR,724.84,597.5
+Cornélio Procópio,PR,Maringá,PR,164.18,148.7
+Florianópolis,SC,Porto Alegre,RS,456.44,337.5
+Cornélio Procópio,PR,Porto Alegre,RS,1080.16,895.5
+Cornélio Procópio,PR,Florianópolis,SC,697.87,575.7

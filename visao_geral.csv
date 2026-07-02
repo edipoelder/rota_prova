@@ -1,0 +1,42 @@
+cidade1,estado1,cidade2,estado2,distancia_km,tempo_min
+Dourados,MS,Campo Grande,MS,224.97,206.2
+Fortaleza,CE,Mossoró,RN,231.76,212.2
+Cajazeiras,PB,Pau dos Ferros,RN,100.56,92.4
+Guarabira,PB,Mamanguape,PB,46.76,53.5
+Guarabira,PB,Nazaré da Mata,PE,130.51,128.1
+Guarabira,PB,Recife,PE,195.13,181.9
+Guarabira,PB,Currais Novos,RN,183.57,158.3
+Guarabira,PB,Natal,RN,149.51,152.5
+Mamanguape,PB,Nazaré da Mata,PE,126.49,124.5
+Mamanguape,PB,Recife,PE,158.93,140.5
+Mamanguape,PB,Currais Novos,RN,226.71,190.0
+Mamanguape,PB,Natal,RN,128.18,106.8
+Garanhuns,PE,Nazaré da Mata,PE,244.74,208.3
+Garanhuns,PE,Recife,PE,228.94,189.4
+Garanhuns,PE,Maceió,AL,176.25,173.2
+Nazaré da Mata,PE,Recife,PE,68.43,59.2
+Nazaré da Mata,PE,Natal,RN,249.76,226.2
+Parnaíba,PI,São Bernardo,MA,116.15,115.2
+Itabaiana,SE,São Cristóvão,SE,66.80,60.8
+Pau dos Ferros,RN,Currais Novos,RN,245.56,203.2
+Pau dos Ferros,RN,Mossoró,RN,152.33,110.7
+Pau dos Ferros,RN,Assu,RN,194.10,162.8
+Currais Novos,RN,Mossoró,RN,199.08,160.3
+Currais Novos,RN,Assu,RN,138.55,128.9
+Currais Novos,RN,Natal,RN,179.58,137.2
+Mossoró,RN,Assu,RN,71.05,70.5
+Assu,RN,Natal,RN,206.11,195.1
+Salvador,BA,Santo Antônio de Jesus,BA,178.09,165.2
+Uberaba,MG,Uberlândia,MG,107.33,83.8
+Juiz de Fora,MG,Rio de Janeiro,RJ,191.37,160.0
+Juiz de Fora,MG,Seropédica,RJ,176.62,166.6
+Juiz de Fora,MG,São Gonçalo,RJ,203.46,178.4
+Assis,SP,Londrina,PR,144.30,131.8
+Assis,SP,Maringá,PR,210.74,174.2
+Assis,SP,Cornélio Procópio,PR,95.61,83.6
+Rio de Janeiro,RJ,Seropédica,RJ,70.45,57.6
+Rio de Janeiro,RJ,São Gonçalo,RJ,35.37,38.7
+Seropédica,RJ,São Gonçalo,RJ,91.87,83.9
+Londrina,PR,Maringá,PR,119.80,108.5
+Londrina,PR,Cornélio Procópio,PR,86.31,87.7
+Maringá,PR,Cornélio Procópio,PR,164.18,148.7

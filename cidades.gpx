@@ -1,0 +1,343 @@
+<?xml version="1.0" ?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.1" creator="Script Python - Consulta Nominatim" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <name>Cidades consultadas do CSV</name>
+    <desc>Total de 56 cidades encontradas</desc>
+  </metadata>
+  <wpt lat="-20.7866799" lon="-51.7061247">
+    <name>Três Lagoas - MS</name>
+    <desc>Cidade: Três Lagoas, Estado: MS</desc>
+    <type>Cidade</type>
+    <cmt>Ponto 1 de 56</cmt>
+  </wpt>
+  <wpt lat="-16.0644068" lon="-57.6878972">
+    <name>Cáceres - MT</name>
+    <desc>Cidade: Cáceres, Estado: MT</desc>
+    <type>Cidade</type>
+    <cmt>Ponto 2 de 56</cmt>
+  </wpt>
+  <wpt lat="-15.7939869" lon="-47.8828">
+    <name>Brasília - DF</name>
+    <desc>Cidade: Brasília, Estado: DF</desc>
+    <type>Cidade</type>
+    <cmt>Ponto 3 de 56</cmt>
+  </wpt>
+  <wpt lat="-11.857701" lon="-55.4967824">
+    <name>Sinop - MT</name>
+    <desc>Cidade: Sinop, Estado: MT</desc>
+    <type>Cidade</type>
+    <cmt>Ponto 4 de 56</cmt>
+  </wpt>
+  <wpt lat="-22.2206145" lon="-54.812208">
+    <name>Dourados - MS</name>
+    <desc>Cidade: Dourados, Estado: MS</desc>
+    <type>Cidade</type>
+    <cmt>Ponto 5 de 56</cmt>
+  </wpt>
+  <wpt lat="-20.4640173" lon="-54.6162947">
+    <name>Campo Grande - MS</name>
+    <desc>Cidade: Campo Grande, Estado: MS</desc>
+    <type>Cidade</type>
+    <cmt>Ponto 6 de 56</cmt>
+  </wpt>
+  <wpt lat="-14.8567487" lon="-40.8414804">
+    <name>Vitória da Conquista - BA</name>
+    <desc>Cidade: Vitória da Conquista, Estado: BA</desc>
+    <type>Cidade</type>
+    <cmt>Ponto 7 de 56</cmt>
+  </wpt>
+  <wpt lat="-14.792599" lon="-39.0453843">
+    <name>Ilhéus - BA</name>
+    <desc>Cidade: Ilhéus, Estado: BA</desc>
+    <type>Cidade</type>
+    <cmt>Ponto 8 de 56</cmt>
+  </wpt>
+  <wpt lat="-3.7932167" lon="-38.5280359">
+    <name>Fortaleza - CE</name>
+    <desc>Cidade: Fortaleza, Estado: CE</desc>
+    <type>Cidade</type>
+    <cmt>Ponto 9 de 56</cmt>
+  </wpt>
+  <wpt lat="-5.8777587" lon="-40.3166374">
+    <name>Tauá - CE</name>
+    <desc>Cidade: Tauá, Estado: CE</desc>
+    <type>Cidade</type>
+    <cmt>Ponto 10 de 56</cmt>
+  </wpt>
+  <wpt lat="-6.8897849" lon="-38.5570389">
+    <name>Cajazeiras - PB</name>
+    <desc>Cidade: Cajazeiras, Estado: PB</desc>
+    <type>Cidade</type>
+    <cmt>Ponto 11 de 56</cmt>
+  </wpt>
+  <wpt lat="-6.8513982" lon="-35.4915582">
+    <name>Guarabira - PB</name>
+    <desc>Cidade: Guarabira, Estado: PB</desc>
+    <type>Cidade</type>
+    <cmt>Ponto 12 de 56</cmt>
+  </wpt>
+  <wpt lat="-6.833698" lon="-35.121316">
+    <name>Mamanguape - PB</name>
+    <desc>Cidade: Mamanguape, Estado: PB</desc>
+    <type>Cidade</type>
+    <cmt>Ponto 13 de 56</cmt>
+  </wpt>
+  <wpt lat="-8.8905889" lon="-36.4930896">
+    <name>Garanhuns - PE</name>
+    <desc>Cidade: Garanhuns, Estado: PE</desc>
+    <type>Cidade</type>
+    <cmt>Ponto 14 de 56</cmt>
+  </wpt>
+  <wpt lat="-7.7452689" lon="-35.2286396">
+    <name>Nazaré da Mata - PE</name>
+    <desc>Cidade: Nazaré da Mata, Estado: PE</desc>
+    <type>Cidade</type>
+    <cmt>Ponto 15 de 56</cmt>
+  </wpt>
+  <wpt lat="-9.3817334" lon="-40.4968875">
+    <name>Petrolina - PE</name>
+    <desc>Cidade: Petrolina, Estado: PE</desc>
+    <type>Cidade</type>
+    <cmt>Ponto 16 de 56</cmt>
+  </wpt>
+  <wpt lat="-8.0584933" lon="-34.8848193">
+    <name>Recife - PE</name>
+    <desc>Cidade: Recife, Estado: PE</desc>
+    <type>Cidade</type>
+    <cmt>Ponto 17 de 56</cmt>
+  </wpt>
+  <wpt lat="-5.0874608" lon="-42.8049571">
+    <name>Teresina - PI</name>
+    <desc>Cidade: Teresina, Estado: PI</desc>
+    <type>Cidade</type>
+    <cmt>Ponto 18 de 56</cmt>
+  </wpt>
+  <wpt lat="-2.9147515" lon="-41.7661953">
+    <name>Parnaíba - PI</name>
+    <desc>Cidade: Parnaíba, Estado: PI</desc>
+    <type>Cidade</type>
+    <cmt>Ponto 19 de 56</cmt>
+  </wpt>
+  <wpt lat="-10.6856197" lon="-37.4270517">
+    <name>Itabaiana - SE</name>
+    <desc>Cidade: Itabaiana, Estado: SE</desc>
+    <type>Cidade</type>
+    <cmt>Ponto 20 de 56</cmt>
+  </wpt>
+  <wpt lat="-11.0136465" lon="-37.2071134">
+    <name>São Cristóvão - SE</name>
+    <desc>Cidade: São Cristóvão, Estado: SE</desc>
+    <type>Cidade</type>
+    <cmt>Ponto 21 de 56</cmt>
+  </wpt>
+  <wpt lat="-6.1124964" lon="-38.2062628">
+    <name>Pau dos Ferros - RN</name>
+    <desc>Cidade: Pau dos Ferros, Estado: RN</desc>
+    <type>Cidade</type>
+    <cmt>Ponto 22 de 56</cmt>
+  </wpt>
+  <wpt lat="-6.2626676" lon="-36.5173039">
+    <name>Currais Novos - RN</name>
+    <desc>Cidade: Currais Novos, Estado: RN</desc>
+    <type>Cidade</type>
+    <cmt>Ponto 23 de 56</cmt>
+  </wpt>
+  <wpt lat="-5.1904332" lon="-37.3443872">
+    <name>Mossoró - RN</name>
+    <desc>Cidade: Mossoró, Estado: RN</desc>
+    <type>Cidade</type>
+    <cmt>Ponto 24 de 56</cmt>
+  </wpt>
+  <wpt lat="-5.5836471" lon="-36.9139421">
+    <name>Assu - RN</name>
+    <desc>Cidade: Assu, Estado: RN</desc>
+    <type>Cidade</type>
+    <cmt>Ponto 25 de 56</cmt>
+  </wpt>
+  <wpt lat="-5.805398" lon="-35.2080905">
+    <name>Natal - RN</name>
+    <desc>Cidade: Natal, Estado: RN</desc>
+    <type>Cidade</type>
+    <cmt>Ponto 26 de 56</cmt>
+  </wpt>
+  <wpt lat="-3.3650267" lon="-42.4224814">
+    <name>São Bernardo - MA</name>
+    <desc>Cidade: São Bernardo, Estado: MA</desc>
+    <type>Cidade</type>
+    <cmt>Ponto 27 de 56</cmt>
+  </wpt>
+  <wpt lat="-9.6476843" lon="-35.7339264">
+    <name>Maceió - AL</name>
+    <desc>Cidade: Maceió, Estado: AL</desc>
+    <type>Cidade</type>
+    <cmt>Ponto 28 de 56</cmt>
+  </wpt>
+  <wpt lat="-12.9822499" lon="-38.4812772">
+    <name>Salvador - BA</name>
+    <desc>Cidade: Salvador, Estado: BA</desc>
+    <type>Cidade</type>
+    <cmt>Ponto 29 de 56</cmt>
+  </wpt>
+  <wpt lat="-12.9689361" lon="-39.260914">
+    <name>Santo Antônio de Jesus - BA</name>
+    <desc>Cidade: Santo Antônio de Jesus, Estado: BA</desc>
+    <type>Cidade</type>
+    <cmt>Ponto 30 de 56</cmt>
+  </wpt>
+  <wpt lat="-9.9765362" lon="-67.8220778">
+    <name>Rio Branco - AC</name>
+    <desc>Cidade: Rio Branco, Estado: AC</desc>
+    <type>Cidade</type>
+    <cmt>Ponto 31 de 56</cmt>
+  </wpt>
+  <wpt lat="-2.438489" lon="-54.699611">
+    <name>Santarém - PA</name>
+    <desc>Cidade: Santarém, Estado: PA</desc>
+    <type>Cidade</type>
+    <cmt>Ponto 32 de 56</cmt>
+  </wpt>
+  <wpt lat="-7.1936574" lon="-48.2064645">
+    <name>Araguaína - TO</name>
+    <desc>Cidade: Araguaína, Estado: TO</desc>
+    <type>Cidade</type>
+    <cmt>Ponto 33 de 56</cmt>
+  </wpt>
+  <wpt lat="-10.8778148" lon="-61.9277854">
+    <name>Ji-Paraná - RO</name>
+    <desc>Cidade: Ji-Paraná, Estado: RO</desc>
+    <type>Cidade</type>
+    <cmt>Ponto 34 de 56</cmt>
+  </wpt>
+  <wpt lat="-3.1316333" lon="-59.9825041">
+    <name>Manaus - AM</name>
+    <desc>Cidade: Manaus, Estado: AM</desc>
+    <type>Cidade</type>
+    <cmt>Ponto 35 de 56</cmt>
+  </wpt>
+  <wpt lat="0.0401529" lon="-51.0569588">
+    <name>Macapá - AP</name>
+    <desc>Cidade: Macapá, Estado: AP</desc>
+    <type>Cidade</type>
+    <cmt>Ponto 36 de 56</cmt>
+  </wpt>
+  <wpt lat="-1.45056" lon="-48.4682453">
+    <name>Belém - PA</name>
+    <desc>Cidade: Belém, Estado: PA</desc>
+    <type>Cidade</type>
+    <cmt>Ponto 37 de 56</cmt>
+  </wpt>
+  <wpt lat="-5.3462821" lon="-49.1007401">
+    <name>Marabá - PA</name>
+    <desc>Cidade: Marabá, Estado: PA</desc>
+    <type>Cidade</type>
+    <cmt>Ponto 38 de 56</cmt>
+  </wpt>
+  <wpt lat="-6.6386974" lon="-51.9787582">
+    <name>São Félix do Xingu - PA</name>
+    <desc>Cidade: São Félix do Xingu, Estado: PA</desc>
+    <type>Cidade</type>
+    <cmt>Ponto 39 de 56</cmt>
+  </wpt>
+  <wpt lat="-23.5506507" lon="-46.6333824">
+    <name>São Paulo - SP</name>
+    <desc>Cidade: São Paulo, Estado: SP</desc>
+    <type>Cidade</type>
+    <cmt>Ponto 40 de 56</cmt>
+  </wpt>
+  <wpt lat="-20.3200917" lon="-40.3376682">
+    <name>Vitória - ES</name>
+    <desc>Cidade: Vitória, Estado: ES</desc>
+    <type>Cidade</type>
+    <cmt>Ponto 41 de 56</cmt>
+  </wpt>
+  <wpt lat="-19.750833" lon="-47.936666">
+    <name>Uberaba - MG</name>
+    <desc>Cidade: Uberaba, Estado: MG</desc>
+    <type>Cidade</type>
+    <cmt>Ponto 42 de 56</cmt>
+  </wpt>
+  <wpt lat="-21.7609533" lon="-43.3501129">
+    <name>Juiz de Fora - MG</name>
+    <desc>Cidade: Juiz de Fora, Estado: MG</desc>
+    <type>Cidade</type>
+    <cmt>Ponto 43 de 56</cmt>
+  </wpt>
+  <wpt lat="-22.6620892" lon="-50.420623">
+    <name>Assis - SP</name>
+    <desc>Cidade: Assis, Estado: SP</desc>
+    <type>Cidade</type>
+    <cmt>Ponto 44 de 56</cmt>
+  </wpt>
+  <wpt lat="-22.9110137" lon="-43.2093727">
+    <name>Rio de Janeiro - RJ</name>
+    <desc>Cidade: Rio de Janeiro, Estado: RJ</desc>
+    <type>Cidade</type>
+    <cmt>Ponto 45 de 56</cmt>
+  </wpt>
+  <wpt lat="-16.7495727" lon="-43.8687268">
+    <name>Montes Claros - MG</name>
+    <desc>Cidade: Montes Claros, Estado: MG</desc>
+    <type>Cidade</type>
+    <cmt>Ponto 46 de 56</cmt>
+  </wpt>
+  <wpt lat="-18.9188041" lon="-48.2767837">
+    <name>Uberlândia - MG</name>
+    <desc>Cidade: Uberlândia, Estado: MG</desc>
+    <type>Cidade</type>
+    <cmt>Ponto 47 de 56</cmt>
+  </wpt>
+  <wpt lat="-19.9227318" lon="-43.9450948">
+    <name>Belo Horizonte - MG</name>
+    <desc>Cidade: Belo Horizonte, Estado: MG</desc>
+    <type>Cidade</type>
+    <cmt>Ponto 48 de 56</cmt>
+  </wpt>
+  <wpt lat="-22.751834" lon="-43.7082554">
+    <name>Seropédica - RJ</name>
+    <desc>Cidade: Seropédica, Estado: RJ</desc>
+    <type>Cidade</type>
+    <cmt>Ponto 49 de 56</cmt>
+  </wpt>
+  <wpt lat="-22.821635" lon="-42.9956797">
+    <name>São Gonçalo - RJ</name>
+    <desc>Cidade: São Gonçalo, Estado: RJ</desc>
+    <type>Cidade</type>
+    <cmt>Ponto 50 de 56</cmt>
+  </wpt>
+  <wpt lat="-24.9554996" lon="-53.4560544">
+    <name>Cascavel - PR</name>
+    <desc>Cidade: Cascavel, Estado: PR</desc>
+    <type>Cidade</type>
+    <cmt>Ponto 51 de 56</cmt>
+  </wpt>
+  <wpt lat="-23.4761271" lon="-51.1179013">
+    <name>Londrina - PR</name>
+    <desc>Cidade: Londrina, Estado: PR</desc>
+    <type>Cidade</type>
+    <cmt>Ponto 52 de 56</cmt>
+  </wpt>
+  <wpt lat="-23.425269" lon="-51.9382078">
+    <name>Maringá - PR</name>
+    <desc>Cidade: Maringá, Estado: PR</desc>
+    <type>Cidade</type>
+    <cmt>Ponto 53 de 56</cmt>
+  </wpt>
+  <wpt lat="-30.0324999" lon="-51.2303767">
+    <name>Porto Alegre - RS</name>
+    <desc>Cidade: Porto Alegre, Estado: RS</desc>
+    <type>Cidade</type>
+    <cmt>Ponto 54 de 56</cmt>
+  </wpt>
+  <wpt lat="-27.5973002" lon="-48.5496098">
+    <name>Florianópolis - SC</name>
+    <desc>Cidade: Florianópolis, Estado: SC</desc>
+    <type>Cidade</type>
+    <cmt>Ponto 55 de 56</cmt>
+  </wpt>
+  <wpt lat="-23.1825218" lon="-50.6499263">
+    <name>Cornélio Procópio - PR</name>
+    <desc>Cidade: Cornélio Procópio, Estado: PR</desc>
+    <type>Cidade</type>
+    <cmt>Ponto 56 de 56</cmt>
+  </wpt>
+</gpx>

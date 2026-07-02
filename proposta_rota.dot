@@ -1,0 +1,9 @@
+graph G {
+  rankdir=LR;
+  node [shape=circle, style=filled, fillcolor=lightgreen];
+
+  "Mamanguape (PB)" -- "Guarabira (PB)" [label="47km, 54min"];
+  "Guarabira (PB)" -- "Nazaré da Mata (PE)" [label="131km, 128min"];
+  "Nazaré da Mata (PE)" -- "Recife (PE)" [label="68km, 59min"];
+  "Recife (PE)" -- "Garanhuns (PE)" [label="229km, 189min"];
+}
